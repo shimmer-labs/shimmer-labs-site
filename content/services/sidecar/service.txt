@@ -128,7 +128,7 @@ Stats:
   number: '5x'
   label: 'Creator outreach output for Sarah Gold at Supabase, 15 hrs/week back'
 -
-  number: '50+'
+  number: '250'
   label: 'Cancellations and freezes handled to date for Sweat Yoga, including graduation rush'
 -
   number: '95%'

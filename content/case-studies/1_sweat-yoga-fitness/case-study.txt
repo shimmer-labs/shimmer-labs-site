@@ -5,11 +5,11 @@ Title: Sweat Yoga & Fitness
 Date: 2026-04-24
 ----
 
-Meta_description: MVP live in week one, autonomous by week four. How Shimmer Labs built membership, scheduling, and DM automations for a Stillwater yoga studio.
+Meta_description: 250 cancellations and freezes automated, plus a Shopify boutique launched for Black Friday 2026. How Shimmer Labs works with a Stillwater yoga studio.
 
 ----
 
-Updated: 2026-09-28
+Updated: 2026-11-24
 ----
 
 Featured: true
@@ -24,7 +24,7 @@ Summary: Anna Moore was burning out. Her booking platform had no API. We built h
 
 ----
 
-Index_metric: MVP live in week 1, autonomous by week 4. 50+ cancellations and freezes processed to date.
+Index_metric: MVP live in week 1, autonomous by week 4. 250 cancellations and freezes processed to date. Online boutique live on Shopify.
 
 ----
 
@@ -56,7 +56,7 @@ Engagement_timeline: March 2026 to ongoing
 
 ----
 
-Platforms: WellnessLiving, Gmail, Instagram, When I Work
+Platforms: WellnessLiving, Shopify, Gmail, Instagram, When I Work
 
 ----
 
@@ -151,6 +151,23 @@ Automations_list:
     The agent drafts shifts as **unpublished** in When I Work. Anna reviews and publishes. A coverage gap email listing unfilled shifts is prepped as a draft for Anna to approve before it sends.
 
     The AI enjoys this kind of problem. Anna did not.
+-
+  title: Online boutique on Shopify
+  status: Live
+  description: |
+    For years Sweat only sold its retail in the studio. WellnessLiving has an online store feature, but the shopping experience was clunky enough that nobody wanted to send customers there. In November 2026, right before Black Friday, the boutique went live on Shopify at [boutique.sweatyogafitness.com](https://boutique.sweatyogafitness.com). Leggings, sports bras, grip socks, yoga mats, jewelry, all of it, with in-store pickup.
+
+    Memberships, gift cards, and mat rentals stayed in WellnessLiving. Everything else on the racks moved.
+
+    The hard part of a migration like this is not technical. Somebody has to count every item in the store and somebody has to follow the checklist. Anna and Melissa Guster did both. AI handled the work around them:
+
+    - **Planning sessions, recorded.** They never ran in a straight line. A class would let out, or somebody would say "oh, one other thing." Claude kept track of every thread and turned the recordings into a migration plan and a checklist.
+    - **An inventory spreadsheet built for the count and the upload.** Easy to fill in while standing at a rack, already formatted for Shopify's product import.
+    - **The store itself.** Claude wrote the theme code and cleaned up product data through Shopify's APIs.
+    - **Browser automation for the rest.** Some Shopify settings live in admin menus the API cannot reach. An agent clicked through those.
+    - **An SEO and AEO check once it was live,** so the store is set up to be found when somebody asks ChatGPT where to buy yoga leggings, and not only when they search Google.
+
+    Same pattern as the cancellations. Humans looked at the process. Software and a little AI did the tedious part.
 
 ----
 
@@ -164,11 +181,11 @@ Infrastructure that quietly supports the automations:
 
 ----
 
-Results_intro: One month from kickoff to fully autonomous. Still running.
+Results_intro: One month from kickoff to fully autonomous. Still running eight months later.
 
 ----
 
-Results_headline_stat: 50+
+Results_headline_stat: 250
 
 ----
 
@@ -228,7 +245,7 @@ Collaborator_paragraph:
 
 ----
 
-Tech_stack: Perplexity Computer, ManyChat Pro + AI, Claude Desktop, Claude in Chrome, Gmail, WellnessLiving, When I Work, Instagram, WordPress
+Tech_stack: Perplexity Computer, ManyChat Pro + AI, Claude Desktop, Claude in Chrome, Gmail, WellnessLiving, Shopify, When I Work, Instagram, WordPress
 
 ----
 

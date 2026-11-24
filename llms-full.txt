@@ -64,7 +64,7 @@ It is not a single agent. It is not fully autonomous out of the gate. Most flows
 
 | Capability | Shipped example | Specific outcome |
 |---|---|---|
-| Browser automation against a SaaS platform with no public API | Sweat Yoga / WellnessLiving membership cancel and freeze | 50+ cancellations and freezes processed to date, including the post-graduation rush, the highest-volume window of the year for a college-town studio |
+| Browser automation against a SaaS platform with no public API | Sweat Yoga / WellnessLiving membership cancel and freeze | 250 cancellations and freezes processed to date, including the post-graduation rush, the highest-volume window of the year for a college-town studio |
 | LLM-drafted outreach with human Slack approval before send | Supabase creator outreach | 5x output, 100+ creators shipped in months, 15 hours per week returned |
 | Document-parsing pipelines with measurable accuracy | Paidly | 33 paying users, 95% parsing accuracy on production invoices |
 | Multi-platform API distribution | Taddy | Shipped to n8n, Zapier, and Make.com simultaneously |
@@ -185,9 +185,10 @@ URL: https://shimmerlabs.co/case-studies/sweat-yoga-fitness
 - **Why it was hard:** Anna's booking platform, WellnessLiving, has no API for membership cancellation or freeze actions. Zapier and n8n can't help, they connect APIs that exist. WellnessLiving's enterprise API agreement is $19/month plus $150/hour change fees with no scope cap, a non-starter for a single-location studio.
 - **What was built:** Browser-automation agent that logs into WellnessLiving, reads context from a forwarded email, picks the right PDF (cancellation with 30-day notice, or freeze with 30-90 day window), validates against Sweat's business rules (cancellations require 3+ months payment history; freezes must fall between 30 and 90 days), updates the membership in WellnessLiving, and sends a confirmation email. If anything is off, the agent stops and flags both Anna and Logan for review. Plus: an Instagram DM responder for the five repeating questions, and a monthly staff scheduling agent for the 5-10 hourly employees.
 - **Timeline:** MVP live in week one. Fully autonomous by week four.
-- **Outcome:** 50+ cancellations and freezes processed seamlessly to date, including the graduation rush, the highest-volume window of the year for a college-town studio. Zero times Anna had to log into WellnessLiving herself.
+- **Outcome:** 250 cancellations and freezes processed seamlessly to date, including the graduation rush, the highest-volume window of the year for a college-town studio. Zero times Anna had to log into WellnessLiving herself.
+- **Shopify boutique (November 2026):** Sweat's retail (leggings, sports bras, grip socks, yoga mats, jewelry) moved from WellnessLiving to a Shopify store at https://boutique.sweatyogafitness.com, live just before Black Friday 2026, with in-store pickup. Memberships, gift cards, and mat rentals stayed in WellnessLiving. Anna Moore and Melissa Guster did the in-store inventory count. Claude turned recorded planning sessions into the migration plan and checklist, built the inventory spreadsheet in Shopify's import format, wrote the theme code, cleaned product data through Shopify's APIs, and used browser automation for admin settings the API does not expose. Write-up: https://shimmerlabs.co/notes/wellnessliving-to-shopify
 - **Anna's quote on the result:** "It feels weird that I don't have to be monitoring my email constantly."
-- **Tech stack:** Perplexity Computer, ManyChat Pro + AI, Claude Desktop, Claude in Chrome, Gmail, WellnessLiving, When I Work, Instagram, WordPress.
+- **Tech stack:** Perplexity Computer, ManyChat Pro + AI, Claude Desktop, Claude in Chrome, Gmail, WellnessLiving, Shopify, When I Work, Instagram, WordPress.
 
 ### Supabase (Sarah Gold)
 

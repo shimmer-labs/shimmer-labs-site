@@ -1,0 +1,104 @@
+Title: How do you move a studio's retail from WellnessLiving to Shopify?
+
+----
+
+Seo_title: WellnessLiving to Shopify: How a Yoga Studio Moved Its Retail Online
+
+----
+
+Meta_description: How Sweat Yoga & Fitness in Stillwater moved its boutique from WellnessLiving to Shopify: what moved, what stayed, the inventory count, and the checklist.
+
+----
+
+Eyebrow: Notes
+
+----
+
+Date: 2026-11-24
+
+----
+
+Updated: 2026-11-24
+----
+
+Intro: You don't leave WellnessLiving. You keep it for what it's good at (memberships, class booking, gift cards, rentals) and move only the retail to Shopify. That's what Sweat Yoga & Fitness in Stillwater, Oklahoma did in November 2026. Their boutique is now live at boutique.sweatyogafitness.com with in-store pickup, after years of selling only inside the studio. The work is a physical inventory count, a spreadsheet in Shopify's import format, a store theme, and a checklist somebody actually follows.
+
+----
+
+Text:
+
+## Why move the retail at all
+
+Sweat is a yoga and fitness studio across the street from our office. It also has a real boutique inside: leggings, sports bras, grip socks, yoga mats, jewelry. For years the only way to buy any of it was to walk in.
+
+WellnessLiving, the platform that runs Sweat's schedule and memberships, does have an online store feature. We looked at it. The shopping experience was clunky enough that nobody wanted to send customers there, and a product page nobody can find or enjoy using might as well not exist.
+
+Shopify is built for exactly this one job. So the retail went there, and everything else stayed put.
+
+## What moved and what stayed
+
+| Stayed in WellnessLiving | Moved to Shopify |
+|---|---|
+| Memberships and subscriptions | Clothing (leggings, tops, sports bras, shorts, hoodies) |
+| Class booking and schedule | Grip socks |
+| Gift cards | Yoga mats and props |
+| Mat rentals | Jewelry, bags, and wellness products |
+
+The rule we used: if it's tied to a membership or a class, leave it alone. If it sits on a rack or a shelf, it moves.
+
+Right now the store is in-store pickup only. You order online and grab it at the studio. Shipping can come later. Starting with pickup meant the launch didn't have to wait on shipping rates, boxes, and returns.
+
+## The part nobody can skip: counting
+
+Every item in the store had to be counted by hand. Sizes, colors, quantities. Anna Moore, who owns Sweat, and Melissa Guster did that, and it's the least glamorous and most important part of the whole project. An online store with wrong inventory sells things you don't have.
+
+What made the count bearable was the spreadsheet. We had Claude build one that was easy to fill in while standing at a rack, and was already laid out the way Shopify's product import expects: one row per size and color, with the columns Shopify reads for title, vendor, product type, option values, price, SKU, and quantity. Count once, upload once. No retyping the count into a second format afterward.
+
+## Where AI actually helped
+
+Less than you'd think, and in boring places.
+
+**Keeping track of the plan.** I recorded our planning sessions. They never went in a straight line. A class would let out, or somebody would say "oh, one other thing!" in the middle of a different thing. Claude took the recordings and turned them into a migration plan and a checklist, and kept both current as decisions changed.
+
+**Writing the store.** Claude wrote the theme code for the storefront.
+
+**Cleaning the data.** After the import, product data needed tidying. Claude did that through Shopify's APIs instead of somebody clicking through product after product.
+
+**Clicking the buried stuff.** Some Shopify settings live in admin menus the API can't reach. A browser agent handled those, the same approach we use for Sweat's <a href="/case-studies/sweat-yoga-fitness">membership cancellations and freezes in WellnessLiving</a>, which has now processed 250 requests.
+
+**Checking findability.** Once the store was live we ran an SEO and AEO check: clear product titles, real descriptions, product types and collections that match how people search. The goal is that the store can be found when someone asks ChatGPT or another AI assistant where to buy yoga leggings in Stillwater, and not only when they type it into Google. Nobody can promise an AI will recommend you. You can make it easy for one to understand what you sell.
+
+The surprising thing is how little of this is AI. It's mostly people looking hard at a process, then using software and a little AI for the tedious parts.
+
+## Build your own migration checklist
+
+If you're a studio owner thinking about this, record yourself talking through it with whoever runs your front desk. Twenty messy minutes is fine. Then paste the transcript into whatever AI you already use, with this:
+
+> Below is a transcript of me and my team talking through moving our retail products from [CURRENT SYSTEM] to Shopify. The conversation jumps around. Pull out every decision we made, every open question, and every task somebody mentioned. Then give me: (1) a list of what moves to Shopify and what stays where it is, (2) a step-by-step checklist in the order the work has to happen, with a name next to each step, and (3) the open questions we still need to answer. Don't invent details we didn't say. If something is unclear, put it in the open questions.
+
+That gets you the plan. If you want help with the rest, <a href="/office-hours">office hours</a> are free and this is a fine thing to bring.
+
+----
+
+Faq:
+
+-
+  question: Do I have to leave WellnessLiving to sell on Shopify?
+  answer: >
+    No. Sweat Yoga & Fitness kept WellnessLiving for memberships, class booking, gift cards, and mat rentals, and moved only its retail products to Shopify. The two run side by side.
+-
+  question: Can WellnessLiving sell products online by itself?
+  answer: >
+    It has an online store feature. For Sweat, the shopping experience wasn't good enough to send customers to, which is why the studio's merchandise had only ever been sold in person. Shopify gave the boutique a real storefront.
+-
+  question: Does the Sweat Yoga boutique ship?
+  answer: >
+    Not yet. As of November 2026, orders at boutique.sweatyogafitness.com are in-store pickup at the studio in Stillwater, Oklahoma.
+-
+  question: What's the hardest part of moving a studio's retail to Shopify?
+  answer: >
+    The physical inventory count. Every size and color has to be counted by a person. The way to make it hurt less is to count straight into a spreadsheet that's already in Shopify's product import format, so the count gets entered once.
+-
+  question: How much of a migration like this is AI?
+  answer: >
+    Not much. People did the counting and made the decisions. AI kept the plan and checklist straight from recorded meetings, built the import spreadsheet, wrote the theme code, cleaned product data through Shopify's APIs, and clicked through admin settings the API doesn't expose.
