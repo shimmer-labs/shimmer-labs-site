@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><title>07-deepfake</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+  body{display:flex;flex-direction:column;justify-content:center;align-items:center;}
+  .setup{
+    font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:40px;
+    color:rgba(255,255,255,.9);margin-bottom:34px;
+  }
+  .player{
+    width:1160px;border-radius:18px;overflow:hidden;background:#000;
+    border:1px solid rgba(255,255,255,.18);position:relative;
+  }
+  .player img{display:block;width:100%;}
+  .player video{display:none;position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000;}
+  .player.hasvid.playing video{display:block;}
+  .player.playing .playbtn{display:none;}
+  .keyhint{display:none;position:absolute;right:18px;bottom:14px;font-size:20px;color:#fff;background:rgba(10,26,47,.75);padding:6px 14px;border-radius:999px;}
+  .player.ready:not(.playing) .keyhint{display:block;}
+  .player .playbtn{
+    position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+    width:120px;height:120px;border-radius:50%;background:rgba(10,26,47,.7);
+    border:4px solid #fff;display:flex;align-items:center;justify-content:center;
+  }
+  .player .playbtn svg{margin-left:9px;}
+  .caption{
+    font-size:27px;color:rgba(255,255,255,.72);margin-top:26px;max-width:1120px;
+    text-align:center;line-height:1.4;
+  }
+  .caption b{color:#fff;font-weight:600;}
+</style></head>
+<body class="dark">
+<div class="accent"></div>
+<div class="setup">In August I played this for my Chamber of Commerce. Meet Alane, their director.</div>
+<div class="player">
+  <img id="poster" src="../assets/deepfake-poster.jpg" alt="A video thank-you from Alane">
+  <video id="vid" preload="metadata" playsinline></video>
+  <div class="playbtn" id="playbtn"><svg width="48" height="48" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></div>
+</div>
+<script>
+// The video file only ships with the local copy. Hosted, it fails to load and this slide shows the poster.
+(function(){
+  var v=document.getElementById("vid"),p=v.parentNode;
+  var h=document.createElement("div");h.className="keyhint";h.textContent="P to play";p.appendChild(h);
+  p.classList.add("hasvid");
+  v.addEventListener("loadedmetadata",function(){p.classList.add("ready");});
+  function gone(){p.classList.remove("hasvid","playing","ready");}
+  v.addEventListener("error",gone);
+  v.addEventListener("ended",function(){p.classList.remove("playing");});
+  function toggle(){if(!p.classList.contains("hasvid"))return;
+    if(v.paused){p.classList.add("playing");var r=v.play();if(r&&r.catch)r.catch(gone);}else{v.pause();}}
+  function stop(){v.pause();}
+  window.addEventListener("message",function(e){
+    if(e.data==="deck:toggleVideo")toggle(); else if(e.data==="deck:pauseVideo")stop();});
+  window.addEventListener("keydown",function(e){if(e.key==="p"||e.key==="P")toggle();});
+})();
+</script>
+<div class="caption">A video of Alane, the director everyone in that room knows, thanking folks for coming. Then she asked everyone to write down their favorite child&rsquo;s name, just one, and said <b>security would escort out anyone who refused.</b> It looked completely real.</div>
+<div class="num">7</div>
+</body></html>

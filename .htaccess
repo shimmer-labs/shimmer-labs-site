@@ -50,6 +50,8 @@ RewriteCond %{REQUEST_URI} !^/fashion/
 RewriteRule ^fashion([^/].*)?$ https://shimmerlabs.co/fashion/ [R=301,L]
 RewriteCond %{REQUEST_URI} !^/basecamp/
 RewriteRule ^basecamp([^/].*)?$ https://shimmerlabs.co/basecamp/ [R=301,L]
+RewriteCond %{REQUEST_URI} !^/watson/
+RewriteRule ^watson([^/].*)?$ https://shimmerlabs.co/watson/ [R=301,L]
 
 # strip trailing slashes on Kirby pages (real directories like /business-at-lunch/ keep theirs)
 RewriteCond %{REQUEST_FILENAME} !-d

@@ -87,6 +87,7 @@ router.dev.php
 !/realtor-lunch/assets/*.png
 !/fashion/assets/*.png
 !/basecamp/assets/**/*.png
+!/watson/assets/*.png
 
 # QR click logs (runtime, not content)
 site/logs/
