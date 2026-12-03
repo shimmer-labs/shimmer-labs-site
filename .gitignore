@@ -91,3 +91,14 @@ router.dev.php
 
 # QR click logs (runtime, not content)
 site/logs/
+
+# Local reference material and working notes (never commit)
+# ---------------
+
+/references/
+/claude-code-brief.md
+/prd-sidecar-scanner.md
+/reed-site-snapshot.md
+/SELL-SHEET-LESSONS.md
+/seo-monitoring-setup.md
+/shimmerlabs-truth-layer-audit-v2.md
