@@ -822,6 +822,7 @@ return [
           'office-hours',
           'event-video',
           'ai-starter-kit',
+          'presentations',
         ];
         foreach ($extraPages as $slug) {
           if ($p = $site->find($slug)) {

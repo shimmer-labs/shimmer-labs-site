@@ -59,6 +59,7 @@
             <li><a href="<?= url('ai-security-business') ?>">Security for Business</a></li>
             <li><a href="<?= url('ai-security-education') ?>">Security for Higher Ed</a></li>
             <li><a href="<?= url('notes') ?>">Notes</a></li>
+            <li><a href="<?= url('presentations') ?>">Presentations</a></li>
             <li><a href="<?= url('sbu') ?>">Main Street AI</a></li>
           </ul>
         </div>

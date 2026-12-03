@@ -1,0 +1,72 @@
+title: Presentations
+icon: 🎤
+
+columns:
+  - width: 2/3
+    fields:
+      hero_title:
+        type: text
+        label: Hero title
+      eyebrow:
+        type: text
+        label: Eyebrow
+      intro:
+        type: textarea
+        label: Intro
+        size: small
+      decks:
+        type: structure
+        label: Talks and slide decks
+        sortable: true
+        columns:
+          title: true
+          venue: true
+          date: true
+        fields:
+          title:
+            type: text
+            required: true
+          venue:
+            type: text
+          date:
+            type: date
+            display: MMMM D, YYYY
+          url:
+            type: text
+            label: Slides URL (site-relative, e.g. /basecamp/)
+          pdf:
+            type: text
+            label: PDF URL (optional)
+          extra_label:
+            type: text
+            label: Extra link label (optional, e.g. Workbook)
+          extra_url:
+            type: text
+            label: Extra link URL (optional)
+      guides:
+        type: structure
+        label: Free guides
+        sortable: true
+        columns:
+          title: true
+        fields:
+          title:
+            type: text
+            required: true
+          url:
+            type: text
+            label: Guide landing page (not the PDF)
+          blurb:
+            type: text
+  - width: 1/3
+    fields:
+      seo_title:
+        type: text
+        label: SEO title
+      meta_description:
+        type: textarea
+        label: Meta description
+        size: small
+      updated:
+        type: date
+        label: Updated

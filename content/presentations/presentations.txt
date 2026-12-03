@@ -1,0 +1,87 @@
+Title: Presentations and whitepapers
+
+----
+
+Seo_title: Talks, Slide Decks and Free Guides on AI for Small Business | Shimmer Labs
+
+----
+
+Hero_title: Talks, slides and the guides behind them
+
+----
+
+Eyebrow: Presentations
+
+----
+
+Intro: Every talk Logan has given in Oklahoma this year, with the slides and the workbook where there is one, plus the three free guides. Steal what helps.
+
+----
+
+Meta_description: Slide decks and free guides from Shimmer Labs talks on AI for small business: Basecamp, OSU, the Riata Center and the Stillwater Chamber.
+
+----
+
+Updated: 2026-12-03
+
+----
+
+Decks:
+
+-
+  title: Automate with Confidence
+  venue: Business in the Age of AI Basecamp, Meridian Technology Center
+  date: 2026-11-16
+  url: /basecamp/
+  pdf: /basecamp/Basecamp-Automate-with-Confidence.pdf
+  extra_label: Workbook
+  extra_url: /basecamp/workbook.html
+-
+  title: Save a Seat for the Customer
+  venue: OSU Fashion Entrepreneurship guest lecture
+  date: 2026-10-21
+  url: /fashion/
+  pdf: /fashion/Save-a-Seat-for-the-Customer.pdf
+  extra_label: ""
+  extra_url: ""
+-
+  title: My One-Year Crash Course in Entrepreneurship
+  venue: OSU Intro to Entrepreneurship
+  date: 2026-10-01
+  url: /intro-entrepreneurship/
+  pdf: /intro-entrepreneurship/One-Year-Crash-Course.pdf
+  extra_label: ""
+  extra_url: ""
+-
+  title: Business in the Age of AI
+  venue: OSU Riata Center for Entrepreneurship
+  date: 2026-09-24
+  url: /riata-center/
+  pdf: /riata-center/Riata-Business-Age-of-AI.pdf
+  extra_label: ""
+  extra_url: ""
+-
+  title: "AI for Every Business: The Upside, the Scams, and How Not to Get Got"
+  venue: Stillwater Chamber Business@Lunch
+  date: 2026-08-14
+  url: /business-at-lunch/
+  pdf: ""
+  extra_label: ""
+  extra_url: ""
+
+----
+
+Guides:
+
+-
+  title: AI Agents for Small Business
+  url: /ai-agents-guide
+  blurb: What an AI agent actually is, what it can take off your plate, and where to start.
+-
+  title: Using AI Securely in Your Business
+  url: /ai-security-business
+  blurb: The habits and settings that keep your data and your customers' data where they belong.
+-
+  title: Using AI Securely in Higher Education
+  url: /ai-security-education
+  blurb: The same security tune-up, written for faculty and staff.
