@@ -22,14 +22,14 @@
           <span class="engagement__num">3</span>
           <div class="engagement__body">
             <h3 class="engagement__step-title">Quick wins in month one</h3>
-            <p>The first fixes go in during the first two weeks of the Concierge, on your screen, with you at the keyboard. One process at a time, and the hours come back before the first invoice.</p>
+            <p>The first fixes go in during the first couple of weeks of the Concierge, on site, with you at the keyboard. One process at a time, and the hours come back before the first invoice.</p>
           </div>
         </li>
         <li class="engagement__step">
           <span class="engagement__num">4</span>
           <div class="engagement__body">
             <h3 class="engagement__step-title">A standing partner</h3>
-            <p>Two working sessions a month, text access between them, a shared hub of everything built. When a process is too big to build together, Sidecar builds and runs it for you. Cancel anytime.</p>
+            <p>Regular on-site sessions, usually weekly, text access between them, a shared hub of everything built. When a process is too big to build together, Sidecar builds and runs it for you. Cancel anytime.</p>
           </div>
         </li>
       </ol>

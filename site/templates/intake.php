@@ -95,7 +95,7 @@
             <select name="start_with" id="start_with" required>
               <option value="" disabled selected>Pick one</option>
               <option value="assessment">Operations Assessment (a day on site, a written 90-day plan)</option>
-              <option value="concierge">AI Concierge (standing partner, two sessions a month)</option>
+              <option value="concierge">AI Concierge (standing partner, regular on-site sessions)</option>
               <option value="not-sure">Not sure, tell me</option>
             </select>
           </div>
@@ -120,7 +120,7 @@
 
           <button type="submit" class="btn btn--cta" id="form-submit">Send my intake →</button>
 
-          <p class="form-note">The Operations Assessment is $1,500 for teams up to 10 and $2,500 for 11 to 50, one time, with half credited to your first Concierge month. The AI Concierge is priced by team size, $1,000 to $3,000/mo (pick your team size above to see yours), and the next 5 clients get one tier down, locked in. Logan reads every submission personally. No spam, no drip campaigns you didn't ask for.</p>
+          <p class="form-note">The Operations Assessment is $1,500 for teams up to 10 and $2,500 for 11 to 50, one time, with half credited to your first Concierge month. The AI Concierge is priced by team size, $1,500 to $8,000/mo by team size, and we quote yours once we talk. Logan reads every submission personally. No spam, no drip campaigns you didn't ask for.</p>
         </form>
       </div>
     </div>
@@ -165,9 +165,9 @@
     }
 
     var tierHints = <?= json_encode(array_map(fn($t) => match ($t['name']) {
-      'Custom' => 'Custom pricing, starts at $4,000/mo. We\'ll talk.',
-      'Solo'   => 'Solo tier: $1,000/mo. Founding offer: next 5 clients pay $750, locked in.',
-      default  => $t['name'] . ' tier: $' . number_format($t['price']) . '/mo. Founding offer: next 5 clients get one tier down.',
+      'Custom' => 'Custom pricing for teams this size. We\'ll talk.',
+      'Solo'   => 'AI Concierge starts at $1,500/mo for a solo operator.',
+      default  => 'AI Concierge runs $1,500 to $8,000/mo by team size. We quote yours once we talk.',
     }, option('concierge.tiers'))) ?>;
     var hintEl = document.getElementById('team_size_hint');
     form.team_size.addEventListener('change', function () {

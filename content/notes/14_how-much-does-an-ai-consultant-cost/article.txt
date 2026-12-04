@@ -6,7 +6,7 @@ Seo_title: How Much Does an AI Consultant Cost for a Small Business? Real Oklaho
 
 ----
 
-Meta_description: An AI consultant costs a small business $1,000 to $3,000 a month ongoing, or $1,500 to $2,500 one time for an assessment. Our real Stillwater, OK prices.
+Meta_description: An AI consultant costs a small business $1,500 to $8,000 a month ongoing, or $1,500 to $2,500 one time for an assessment. Our real Stillwater, OK prices.
 
 ----
 
@@ -21,7 +21,7 @@ Date: 2026-09-28
 Updated: 2026-09-28
 ----
 
-Intro: An AI consultant costs a small business $1,000 to $3,000 a month for ongoing help, or $1,500 to $2,500 for a one-time assessment. At least, that's what Shimmer Labs charges in Stillwater, Oklahoma, and those are real prices, not a range from a pricing guide. Below is what each way of paying costs, what the money should buy, and how to tell if it paid off.
+Intro: An AI consultant costs a small business $1,500 to $8,000 a month for ongoing help, or $1,500 to $2,500 for a one-time assessment. At least, that's what Shimmer Labs charges in Stillwater, Oklahoma, and those are real prices, not a range from a pricing guide. Below is what each way of paying costs, what the money should buy, and how to tell if it paid off.
 
 ----
 
@@ -35,7 +35,7 @@ Every AI consulting quote you get will be one of three shapes. Hourly, project, 
 
 **Project.** You pay a fixed price for a defined piece of work. This is fine when the scope is real. The problem with the $5,000 to $25,000 range is that it's wide enough to mean anything. A project quote is only useful when it names the process, the deliverable, and who owns the result. Our version of a project is the <a href="/services/assessment">Operations Assessment</a>, and it costs $1,500 or $2,500 depending on headcount.
 
-**Retainer.** You pay a flat monthly fee for ongoing help. The $500 a month figure you'll see online usually buys a monthly check-in call and not much else. At the other end, AI automation agencies quote retainers from $5,000 a month, and most of them never set foot in your building. Our retainer is the <a href="/services/concierge">AI Concierge</a>. It runs $1,000 to $3,000 a month depending on team size, with no contract.
+**Retainer.** You pay a flat monthly fee for ongoing help. The $500 a month figure you'll see online usually buys a monthly check-in call and not much else. At the other end, AI automation agencies quote retainers from $5,000 a month, and most of them never set foot in your building. Our retainer is the <a href="/services/concierge">AI Concierge</a>. It runs $1,500 to $8,000 a month depending on team size, with regular on-site sessions, usually weekly, with no contract.
 
 ## What Shimmer Labs charges
 
@@ -46,14 +46,14 @@ We publish the whole ladder because nobody else in Oklahoma does. Here it is, ch
 | Snapshot | Anyone curious | Free |
 | Operations Assessment | Teams up to 10 | $1,500 one time |
 | Operations Assessment | Teams of 11 to 50 | $2,500 one time |
-| AI Concierge, Solo | Just you | $1,000 a month |
+| AI Concierge, Solo | Just you | From $1,500 a month |
 | AI Concierge, Crew | 2 to 10 people | $1,500 a month |
-| AI Concierge, Shop | 11 to 25 people | $2,250 a month |
-| AI Concierge, Company | 26 to 50 people | $3,000 a month |
+| AI Concierge, Shop | 11 to 25 people | Quoted by team size |
+| AI Concierge, Company | 26 to 50 people | Up to $8,000 a month |
 | AI Concierge, 51+ | Bigger teams | Custom, from $4,000 a month |
 | Sidecar | A process we build and run for you | From $1,000 to build, from $250 a month to run |
 
-A few details that matter. The Concierge has no contract, and your rate locks for 12 months. The founding offer gives the next 5 clients one tier down, locked in. If you do the Assessment and start the Concierge within 30 days, half the Assessment fee comes off your first month. <a href="/services/sidecar">Sidecar</a> builds are half up front and half at go-live, model API costs pass through at cost, and you can cancel anytime.
+A few details that matter. The Concierge has no contract, and your rate locks for 12 months. If you do the Assessment and start the Concierge within 30 days, half the Assessment fee comes off your first month. <a href="/services/sidecar">Sidecar</a> builds are half up front and half at go-live, model API costs pass through at cost, and you can cancel anytime.
 
 If you want to see how those numbers stack up against agencies, fractional COOs, coaches, and a full-time hire, the <a href="/comparison">comparison page</a> has the table. Short version: fractional COOs typically run $5,000 to $15,000 a month, and business coaches $500 to $3,000. A $40,000 office manager costs about $67,000 a year once you load in taxes and benefits. Zapier shops and freelancers will build you something for $500 to $5,000 and then disappear.
 
@@ -65,7 +65,7 @@ The free Snapshot gets you one page back: the five tasks eating your week and th
 
 The Operations Assessment is a day on site. We interview your staff, map three to five of your processes, and build an hours ledger showing where the time actually goes. You get a written 90-day plan, delivered digitally and printed, with an in-person walkthrough. Whether you hire us after that or not, the plan is yours.
 
-The AI Concierge is two 45-minute working sessions a month and text access between them. A shared progress hub shows what's been done. Working sessions means we sit down and fix a process together. It is not a monthly status call.
+The AI Concierge is regular on-site working sessions, usually weekly and a couple of hours each, with text access between them. A shared progress hub shows what's been done. Working sessions means we sit down and fix a process together. It is not a monthly status call.
 
 Sidecar is a working process that runs without you. You own it. If we stop working together, it keeps running.
 
@@ -102,9 +102,9 @@ The first step costs nothing and doesn't require a sales call. Come to <a href="
 Faq:
 
 -
-  question: Is $1,000 a month a lot for a small business?
+  question: Is $1,500 a month a lot for a small business?
   answer: >
-    It depends on what an hour costs you. At $33 an hour loaded, $1,000 a month is about 30 hours. If the work we do together saves you 30 hours a month, it paid for itself. Most owners we meet are losing more than that to admin and follow-up. Compare it to what you already pay without blinking: managed IT, a bookkeeper, or a single part-time hire. The founding offer also takes Solo to $750 for the next 5 clients.
+    It depends on what an hour costs you. At $33 an hour loaded, $1,500 a month is about 45 hours. If the work we do together saves you 45 hours a month, it paid for itself. Most owners we meet are losing more than that to admin and follow-up. Compare it to what you already pay without blinking: managed IT, a bookkeeper, or a single part-time hire.
 -
   question: Why don't you bill hourly?
   answer: >
@@ -112,12 +112,12 @@ Faq:
 -
   question: What's the difference between the Assessment and the Concierge?
   answer: >
-    The Operations Assessment is a one-time day on site that produces process maps, an hours ledger, and a written 90-day plan. The AI Concierge is the ongoing part: two working sessions a month, text access between them, and a shared progress hub, with no contract. You can do either one alone. If you do the Assessment and start the Concierge within 30 days, half the Assessment fee comes off your first month.
+    The Operations Assessment is a one-time day on site that produces process maps, an hours ledger, and a written 90-day plan. The AI Concierge is the ongoing part: regular on-site sessions, usually weekly, text access between them, and a shared progress hub, with no contract. You can do either one alone. If you do the Assessment and start the Concierge within 30 days, half the Assessment fee comes off your first month.
 -
   question: Do bigger teams really pay more?
   answer: >
-    Yes, and the math is in your favor. Our two sessions a month cost about the same to run whether you have three people or thirty. What changes is the payoff. Every process we fix saves time for every person who touches it, so the bigger the team, the more hours come back. A Company tier at $3,000 a month works out to about $60 per head. That's less per person than most managed IT contracts in Oklahoma.
+    Yes, and the math is in your favor. Our sessions cost about the same to run whether you have three people or thirty. What changes is the payoff. Every process we fix saves time for every person who touches it, so the bigger the team, the more hours come back. A 50-person company pays more in total but far less per person than a solo operator.
 -
   question: What does a first month actually produce?
   answer: >
-    Two working sessions where we sit down and fix real processes, usually starting with whatever the Snapshot or Assessment flagged as the biggest time sink. Between sessions you can text us when something breaks or a new idea shows up. By the end of the month you should have at least one process that runs faster than it did. It's documented in the progress hub, and there's a clear pick for what's next.
+    Regular working sessions where we sit down and fix real processes, usually starting with whatever the Snapshot or Assessment flagged as the biggest time sink. Between sessions you can text us when something breaks or a new idea shows up. By the end of the first month you should have at least one process that runs faster than it did. It's documented in the progress hub, and there's a clear pick for what's next.

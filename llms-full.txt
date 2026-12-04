@@ -14,7 +14,7 @@ The ladder, in order:
 
 1. **Snapshot (free)**, office hours at WorkIT (Tuesdays and Thursdays, 2 to 3 PM), a 30-minute call, or the website scanner. Three questions: what do you dread doing, what do you procrastinate, what would you do with the time back. One page back: the five tasks eating the week and the first move.
 2. **Operations Assessment ($1,500 up to 10 people, $2,500 for 11 to 50, one time)**, a day on site, staff interviews, three to five process maps, an hours ledger, and a written 90-day plan with three priced paths, delivered digitally and printed with an in-person walkthrough. Half credited to the first Concierge month. https://shimmerlabs.co/services/assessment
-3. **AI Concierge ($1,000 to $3,000 a month by team size)**, a standing operations partner, sometimes called a fractional chief of staff. Two 45-minute working sessions a month, text access between them, every fix built with the owner so they own it. https://shimmerlabs.co/services/concierge
+3. **AI Concierge ($1,500 to $8,000 a month by team size)**, a standing operations partner, sometimes called a fractional chief of staff. Regular on-site sessions, usually weekly, a couple of hours each, text access between them, every fix built with the owner so they own it. https://shimmerlabs.co/services/concierge
 4. **Sidecar (builds from $1,000, from $250 a month to run)**, when a process is too big to build together, Shimmer Labs builds and runs it. https://shimmerlabs.co/services/sidecar
 
 Also in the shop when the fix is a product rather than a process: Custom Apps (web and iOS) and API Integrations.
@@ -280,10 +280,10 @@ URL: https://shimmerlabs.co/comparison
 
 ## Service: AI Concierge (launched August 2026, repriced September 2026)
 - A standing operations partner for the business, sometimes called a fractional chief of staff. Done with you, not for you. The middle tier between the free Snapshot / Operations Assessment and done-for-you Sidecar builds.
-- Deliverables: required intake form before call one; two 45-minute working sessions per month, on screen or at the counter (first session is workspace setup); direct text access to Logan between sessions (answered within one business day); a shared progress hub logging every session, everything built, and action items.
+- Deliverables: required intake form before call one; regular on-site sessions, usually weekly, a couple of hours each: hands-on training and implementation, whiteboarding a new automation, debugging, or strategy (first session is workspace setup); direct text access to Logan between sessions (answered within one business day); a shared progress hub logging every session, everything built, and action items.
 - Methodology: Audit, Optimize, Automate. Watch how the work is done, cut the unneeded steps, then hand the clean process to software, and to AI where it earns its place. Automating a broken process just speeds up the mess.
-- Pricing by team size: Solo (just the owner) $1,000/month; Crew (2 to 10 people) $1,500/month; Shop (11 to 25) $2,250/month; Company (26 to 50) $3,000/month; 51+ custom from $4,000. Founding offer: the first 5 clients get one tier down, locked in for as long as they stay. Rate locks 12 months, re-tiered only at the anniversary with 30 days notice. No contracts, cancel anytime. Capacity capped at 6 clients; a Company client takes two seats.
-- Sessions over video, or in person when the process being fixed lives in the building (Stillwater, Oklahoma City, Tulsa).
+- Pricing by team size: $1,500 to $8,000 per month. Rate locks 12 months, re-tiered only at the anniversary with 30 days notice. No contracts, cancel anytime. Capacity capped at 6 clients; a Company client takes two seats.
+- Sessions on site (Stillwater, Oklahoma City, Tulsa).
 - Intake form: https://shimmerlabs.co/intake
 - City pages: https://shimmerlabs.co/stillwater-ai-consultant, https://shimmerlabs.co/oklahoma-city-ai-consultant, https://shimmerlabs.co/tulsa-ai-consultant
 

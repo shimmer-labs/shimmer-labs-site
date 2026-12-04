@@ -12,7 +12,7 @@ Seo_title: AI Consultant in Tulsa Who Shows Up In Person
 Updated: 2026-09-28
 ----
 
-Meta_description: An operations partner who shows up in person in Tulsa, with AI on the parts that deserve it. From $1,000/mo by team size, no contracts.
+Meta_description: An operations partner who shows up in person in Tulsa, with AI on the parts that deserve it. From $1,500/mo by team size, no contracts.
 
 ----
 
@@ -42,7 +42,7 @@ Text:
 
 Some processes can't be fixed over a screen share. The paper on the counter. The whiteboard schedule. The way a job actually moves through your shop, hand to hand. Watching it happen in the building is worth ten discovery calls.
 
-That's the whole idea behind our AI Concierge: two working sessions a month, and when the work calls for it, one of those happens at your Tulsa business. We watch how the work really flows, cut the steps that don't need to exist, and automate what's left, with you at the keyboard so you understand every piece. Between sessions you can text us directly whenever you're stuck.
+That's the whole idea behind our AI Concierge: regular on-site sessions, usually weekly, at your Tulsa business. We watch how the work really flows, cut the steps that don't need to exist, and automate what's left, with you at the keyboard so you understand every piece. Between sessions you can text us directly whenever you're stuck.
 
 ## What we work on
 
@@ -77,9 +77,9 @@ Everyone starts with a free Snapshot: a 30-minute call, or your website through 
 
 ## The plain math
 
-The AI Concierge is priced by team size: $1,000 a month if it's just you, $1,500 for a crew of 2 to 10, $2,250 for a shop of 11 to 25, $3,000 for a company of 26 to 50. Right now the next 5 clients get one tier down, locked in, because we're trying something new. No contracts, cancel anytime. Two working sessions a month plus text access, over video or in person when the process we're fixing lives in the building. If we can't find and kill enough wasted hours to cover that several times over, fire us. The shared progress hub we keep makes that judgment easy: every session, everything built, in one place.
+The AI Concierge is priced by team size, from $1,500 to $8,000 a month. No contracts, cancel anytime. Regular on-site sessions, usually weekly, a couple of hours each, plus text access. If we can't find and kill enough wasted hours to cover that several times over, fire us. The shared progress hub we keep makes that judgment easy: every session, everything built, in one place.
 
-Full details on the <a href="/services/concierge">AI Concierge page</a>. Same price whether we meet over video or across the counter. If there's more than one thing to fix, the <a href="/services/assessment">Operations Assessment</a> comes first: a day at your business, process maps, and a written 90-day plan, $1,500 for teams up to 10 and $2,500 for 11 to 50, half credited to the Concierge.
+Full details on the <a href="/services/concierge">AI Concierge page</a>. Sessions happen at your business. If there's more than one thing to fix, the <a href="/services/assessment">Operations Assessment</a> comes first: a day at your business, process maps, and a written 90-day plan, $1,500 for teams up to 10 and $2,500 for 11 to 50, half credited to the Concierge.
 
 ----
 
@@ -88,11 +88,11 @@ Faq:
 -
   question: Do you actually come to Tulsa?
   answer: >
-    Yes. We're based in Stillwater, about an hour down Highway 51, and we regularly work on site in Tulsa when the process we're fixing lives in the building. Most months mix a session at your business with a session over video, plus direct text access in between.
+    Yes. We're based in Stillwater, about an hour down Highway 51, and we regularly work on site in Tulsa when the process we're fixing lives in the building. Sessions are usually weekly and at your business, plus direct text access in between.
 -
   question: What does an AI consultant cost in Tulsa?
   answer: >
-    Agencies quote retainers from $5,000 a month and up, mostly remote. Our AI Concierge runs $1,000 to $3,000 a month depending on team size, with no contract: two working sessions a month, in person when it helps, and direct text access in between. A crew of 2 to 10 is $1,500 a month, and the next 5 clients get one tier down, locked in. The one-time Operations Assessment is $1,500 for teams up to 10 and $2,500 for 11 to 50. We keep it simple on purpose.
+    Agencies quote retainers from $5,000 a month and up, mostly remote. Our AI Concierge runs $1,500 to $8,000 a month depending on team size, with no contract: regular on-site sessions, usually weekly, and direct text access in between. The one-time Operations Assessment is $1,500 for teams up to 10 and $2,500 for 11 to 50. We keep it simple on purpose.
 -
   question: What happens at the first session?
   answer: >

@@ -104,9 +104,9 @@ Process:
 Pricingtiers:
 
 -
-  name: Up to 10 people
+  name: Half-day on-site Assessment
   price: $1,500
-  description: Solo operators and crews. Half a day on site, three process maps, one walkthrough. Half the fee comes off your first AI Concierge month if you continue within 30 days.
+  description: Solo operators and crews, up to 10 people. A half day on site, three process maps, one walkthrough. Half the fee comes off your first AI Concierge month if you continue within 30 days.
   features: |
     Half day on site
     Three process maps

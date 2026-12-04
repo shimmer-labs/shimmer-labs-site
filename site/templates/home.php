@@ -72,8 +72,8 @@
         <div class="build-card__icon">🤝</div>
         <span class="build-card__step">Step 3</span>
         <h3 class="build-card__title">AI Concierge</h3>
-        <p class="build-card__description">Your standing operations partner. Two working sessions a month, text us when you're stuck, every fix built on your screen so you own it, AI where it earns its place.</p>
-        <span class="build-card__price">from $1,000/mo · priced by team size</span>
+        <p class="build-card__description">Your standing operations partner. Regular on-site sessions, usually weekly, with hands-on training and building. Text us when you're stuck, every fix built with you so you own it, AI where it earns its place.</p>
+        <span class="build-card__price">$1,500 to $8,000/mo · priced by team size</span>
         <span class="build-card__arrow">View Details →</span>
       </a>
       <a href="/services/sidecar" class="build-card">

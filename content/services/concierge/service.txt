@@ -2,19 +2,19 @@ Title: AI Concierge
 
 ----
 
-Seo_title: AI Concierge | Fractional Operations Partner for Oklahoma Small Businesses | From $1,000/mo
+Seo_title: AI Concierge | Fractional Operations Partner for Oklahoma Small Businesses | From $1,500/mo
 
 ----
 
-Meta_description: A standing operations partner for your small business: two working sessions a month, text access between, every fix built with you. $1,000 to $3,000/mo.
+Meta_description: A standing operations partner for your small business: regular on-site working sessions, usually weekly, with text access between and every fix built with you. $1,500 to $8,000/mo.
 
 ----
 
-Summary: The Assessment is the planning. The Concierge is the doing. The AI Concierge is a standing operations partner for your Oklahoma small business. Think fractional chief of staff: someone who fixes the office side of the work with you, month by month, and puts AI on the parts that deserve it. Two working sessions a month, text access between them, and a shared hub of everything we build. Priced by team size from $1,000 to $3,000 a month, no contract, on site in Stillwater, Oklahoma City, and Tulsa when the process lives in your building.
+Summary: The Assessment is the planning. The Concierge is the doing. The AI Concierge is a standing operations partner for your Oklahoma small business. Think fractional chief of staff: someone who fixes the office side of the work with you, session by session, and puts AI on the parts that deserve it. Regular on-site sessions, usually weekly, a couple of hours each, hands-on training and building. Text access between them, and a shared hub of everything we build. Priced by team size from $1,500 to $8,000 a month, no contract, on site in Stillwater, Oklahoma City, and Tulsa.
 
 ----
 
-Pricerange: $1,000 to $3,000/mo, by team size
+Pricerange: $1,500 to $8,000/mo, by team size
 
 ----
 
@@ -30,7 +30,7 @@ Here's who we keep meeting: an owner who is great at the work and buried in ever
 
 Courses don't fix that. Agencies don't either. They disappear into a black box, install something, and leave you with a system you don't understand and can't maintain.
 
-The AI Concierge is the third option: a partner in the seat next to you. Twice a month we get on a working session, you share your screen or we sit at your counter, and we take one recurring task at a time and make it stop eating your week. You watch every step. You understand everything we build. Between sessions, you text us when you're stuck.
+The AI Concierge is the third option: a partner in the seat next to you. Usually every week we show up at your place for a couple of hours and work side by side. Some sessions are hands-on training, some are building, some are whiteboarding a new automation, debugging one that broke, or strategizing what to fix next. We take one recurring task at a time and make it stop eating your week. You watch every step. You understand everything we build. Between sessions, you text us when you're stuck.
 
 ## Start with the Snapshot, then the Assessment
 
@@ -54,7 +54,7 @@ In most businesses we work with, a small slice of the work benefits from a compu
 
 ## Why the price follows team size
 
-One service, four prices, and the price follows how many people you have. A solo operator gets their own hours back. A 30-person shop gets 30 people's hours back from the same two sessions, so it pays more and still gets the lowest per-person price of anything on its books. Count everyone on payroll who touches a computer or a phone for work, regular 1099 help included. We take your word for it on the intake form.
+One service, a range from $1,500 to $8,000 a month, and the price follows how many people you have. A solo operator gets their own hours back. A 30-person shop gets 30 people's hours back from the same sessions, so it pays more and still gets the lowest per-person price of anything on its books. Count everyone on payroll who touches a computer or a phone for work, regular 1099 help included. We take your word for it on the intake form.
 
 Your rate locks for 12 months. If you grow past your band, we re-tier at your anniversary with 30 days notice. Hiring never costs you mid-year. We did the math on <a href="/notes/ai-consultant-cost-per-employee">what this works out to per employee</a> if you want to check our work.
 
@@ -75,9 +75,9 @@ Whatsincluded:
   icon: 📋
   description: Before your first session you fill out one form about your business, your tools, and the tasks eating your week. It's required. It means we start working on minute one of call one instead of spending it fact-finding.
 -
-  title: Two working sessions a month
+  title: Regular on-site sessions
   icon: 🖥️
-  description: 45 minutes each, every two weeks, on your screen or at your counter. The first session is pure setup, getting your workspace and connections in place, so everything after moves fast.
+  description: Usually weekly, a couple of hours each, at your counter. Hands-on training and building, plus whiteboarding new automations, debugging, and strategy. The first session is setup, getting your workspace and connections in place, so everything after moves fast.
 -
   title: Text Logan directly
   icon: 💬
@@ -93,45 +93,44 @@ Pricingtiers:
 
 -
   name: Solo
-  price: $1,000/mo
-  description: Just you. Every hour we hand back is an owner hour, which is the most expensive hour in the building. The founding offer takes the next 5 clients to $750, locked in.
+  price: From $1,500/mo
+  description: Just you. Every hour we hand back is an owner hour, which is the most expensive hour in the building.
   features: |
-    Two 45-minute working sessions per month
+    Regular on-site sessions, usually weekly
     Direct text access between sessions
     Shared progress hub
     Intake and setup included
-    Video, or in person around Stillwater
+    On site around Stillwater
     Cancel anytime, no contracts
   featured: false
 -
   name: Crew
-  price: $1,500/mo
-  description: 2 to 10 people. The shop where the owner still does the books, the scheduling, and the follow-ups. At ten people that's $150 a head, in line with what most of them pay their IT guy per seat.
+  price: Quoted by team size
+  description: 2 to 10 people. The shop where the owner still does the books, the scheduling, and the follow-ups. We quote it once we know your team and how many hours a week you want us in the building.
   features: |
     Everything in Solo
     Fixes built for the whole crew, not just the owner
-    Video, or in person in Stillwater, OKC, and Tulsa
-    Founding offer: next 5 clients pay the Solo price, locked
+    On site in Stillwater, OKC, and Tulsa
   featured: true
 -
   name: Shop
-  price: $2,250/mo
-  description: 11 to 25 people. The owner isn't the only one who has to adopt what we build, so one of your two monthly sessions can be a team session with staff in the room.
+  price: Quoted by team size
+  description: 11 to 25 people. The owner isn't the only one who has to adopt what we build, so some sessions can be team sessions with staff in the room.
   features: |
     Everything in Crew
     One session a month can be a team session
     Rollout help so the fixes actually get used
-    $90 a head at 25 people
+    Priced between Crew and Company
   featured: false
 -
   name: Company
-  price: $3,000/mo
-  description: 26 to 50 people. Enough people that getting them all working the same way is the project. Quarterly half-day on site with the team. Takes two of our six seats.
+  price: Up to $8,000/mo
+  description: 26 to 50 people. Enough people that getting them all working the same way is the project. Team sessions on site. Takes two of our six seats.
   features: |
     Everything in Shop
-    Quarterly half-day on-site working session with your team
+    Regular on-site team sessions
     Department-by-department rollout plan
-    $60 a head at 50 people
+    Lowest per-person price we offer
   featured: false
 
 ----
@@ -143,7 +142,7 @@ Qualifieryes:
 -
   item: You want to understand what gets built, not just have it installed
 -
-  item: You'll actually show up to two sessions a month and do the in-between homework
+  item: You'll actually show up to the weekly sessions and do the in-between homework
 -
   item: You've tried AI tools on your own and stalled out
 
@@ -156,7 +155,7 @@ Qualifierno:
 -
   item: You're looking for a cheap course or a library of videos
 -
-  item: You can't commit an hour and a half a month to working on your own business
+  item: You can't set aside a couple of hours a week to work on your own business
 
 ----
 
@@ -164,10 +163,10 @@ Faq:
 
 -
   question: What is an AI concierge?
-  answer: 'A standing operations partner for a small business, sometimes called a fractional chief of staff. Instead of a course you never finish or an agency that builds in a black box, you get two working sessions a month where we fix and automate your processes together on your screen, direct text access between sessions, and a shared hub tracking everything we build. AI is one of the tools; the job is running the office side of the business with you.'
+  answer: 'A standing operations partner for a small business, sometimes called a fractional chief of staff. Instead of a course you never finish or an agency that builds in a black box, you get regular on-site sessions, usually weekly, where we train you and fix and automate your processes together, direct text access between sessions, and a shared hub tracking everything we build. AI is one of the tools; the job is running the office side of the business with you.'
 -
   question: What actually happens on the calls?
-  answer: 'You share your screen and we work on a real task from your list. First we watch how you do it today, then we cut the unnecessary steps, then we automate what''s left. One process at a time, permanent progress every session. The first call is setup: getting your workspace, connections, and context in place so the rest of the engagement moves fast.'
+  answer: 'We work on a real task from your list. Some sessions are whiteboarding a new automation, some are debugging, some are strategy, and a lot are hands-on training and building. First we watch how you do it today, then we cut the unnecessary steps, then we automate what''s left. One process at a time, permanent progress every session. The first call is setup: getting your workspace, connections, and context in place so the rest of the engagement moves fast.'
 -
   question: Do I need the Operations Assessment first?
   answer: 'Not always. If office hours turned up one obvious problem, start here. If it turned up five, or the work runs through several people, do the <a href="/services/assessment">Assessment</a> first so month one of the Concierge starts with a plan. Half the Assessment fee comes off your first month.'
@@ -179,16 +178,16 @@ Faq:
   answer: 'Because it makes your first paid minute count. The form surfaces the tasks eating your week and the one process you''d pay the most to never do again. We read it before we ever get on a call, so session one starts with a plan instead of an interview. No form, no call. We''re strict about it because it works.'
 -
   question: What does it cost, and is there a contract?
-  answer: 'It depends on how many of you there are. Solo is $1,000 a month, Crew (2 to 10 people) is $1,500, Shop (11 to 25) is $2,250, Company (26 to 50) is $3,000, and past 50 we talk. Right now the next 5 clients get one tier down, locked in for as long as they stay. No contracts, cancel anytime. If a month didn''t earn its keep, stop paying. The hub makes it easy to judge.'
+  answer: 'It depends on how many of you there are. It runs $1,500 to $8,000 a month depending on team size: a solo operator starts at $1,500, a 26 to 50 person company runs up to $8,000, and we quote the middle once we know your team. No contracts, cancel anytime. If a month didn''t earn its keep, stop paying. The hub makes it easy to judge.'
 -
   question: Why does the price go up with team size?
-  answer: 'Because the payoff does. The two sessions cost us about the same whether you have 3 people or 30, but every fix we build together saves hours for every person who touches that process. Thirty people saving one hour a week is 130 hours a month. So bigger teams pay more in total and less per person. A Company client at 50 people pays $60 a head; a Solo client pays $1,000 for one very expensive head, their own.'
+  answer: 'Because the payoff does. Bigger teams mean more people to train and more processes to fix, and every fix we build together saves hours for every person who touches that process. Thirty people saving one hour a week is 130 hours a month. So bigger teams pay more in total and less per person. A solo client pays for one very expensive head, their own.'
 -
   question: How do you count team size, and what if we grow?
   answer: 'Count everyone on payroll who touches a computer or a phone for work, including regular 1099 help. Owners count. Seasonal crew that never opens a laptop doesn''t. You tell us on the intake form and we take your word for it. Your rate locks for 12 months. If you hire past your band, we re-tier at your anniversary with 30 days notice, never mid-year.'
 -
   question: Do you really drive to OKC and Tulsa?
-  answer: 'Yes. Some processes can''t be fixed over a screen share: the paper on the counter, the whiteboard schedule, the way jobs actually flow through the shop. When that''s your situation, we come to you. We''re based in Stillwater and regularly work on site in Oklahoma City and Tulsa. Same price either way.'
+  answer: 'Yes. Some processes can''t be fixed over a screen share: the paper on the counter, the whiteboard schedule, the way jobs actually flow through the shop. When that''s your situation, we come to you. We''re based in Stillwater and regularly work on site in Oklahoma City and Tulsa. Most sessions are on site.'
 
 ----
 

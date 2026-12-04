@@ -69,7 +69,7 @@ if ($page->intendedTemplate()->name() === 'home') {
     '@id' => $site->url() . '#business',
     'name' => 'Shimmer Labs',
     'image' => url('assets/images/shimmer-labs-logo.png'),
-    'description' => 'Operations and AI consulting for Oklahoma small businesses. Free Snapshot, Operations Assessment ($1,500 to $2,500 one time), AI Concierge (done-with-you, $1,000 to $3,000/mo by team size), Sidecar (AI-assisted workflows built for you, from $1,000 + from $250/mo), Custom Apps and API Integrations. Based in Stillwater, Oklahoma.',
+    'description' => 'Operations and AI consulting for Oklahoma small businesses. Free Snapshot, Operations Assessment ($1,500 to $2,500 one time), AI Concierge (done-with-you, regular on-site sessions, $1,500 to $8,000/mo by team size), Sidecar (AI-assisted workflows built for you, from $1,000 + from $250/mo), Custom Apps and API Integrations. Based in Stillwater, Oklahoma.',
     'url' => $site->url(),
     'email' => 'logan@shimmerlabs.co',
     'telephone' => '+1-405-880-6674',
@@ -91,7 +91,7 @@ if ($page->intendedTemplate()->name() === 'home') {
       ['@type' => 'State', 'name' => 'Oklahoma'],
       ['@type' => 'Country', 'name' => 'United States']
     ],
-    'priceRange' => '$1,000 to $3,000 per month',
+    'priceRange' => '$1,500 to $8,000 per month',
     'founder' => [
       '@id' => $site->url() . '#logan'
     ],
@@ -106,7 +106,7 @@ if ($page->intendedTemplate()->name() === 'home') {
         ],
         [
           '@type' => 'Offer',
-          'itemOffered' => ['@type' => 'Service', 'name' => 'AI Concierge (standing operations partner)', 'description' => 'Two working sessions a month, text access between them, every fix built with the owner. Priced by team size.'],
+          'itemOffered' => ['@type' => 'Service', 'name' => 'AI Concierge (standing operations partner)', 'description' => 'Regular on-site sessions, usually weekly, a couple of hours each, with hands-on training and building. Text access between them, every fix built with the owner. $1,500 to $8,000 per month by team size.'],
           'priceSpecification' => ['@type' => 'UnitPriceSpecification', 'minPrice' => '1000', 'maxPrice' => '3000', 'priceCurrency' => 'USD', 'unitText' => 'MONTH']
         ],
         [
@@ -271,7 +271,7 @@ if ($page->intendedTemplate()->name() === 'service') {
         'priceCurrency' => 'USD',
         'unitText' => 'MONTH'
       ],
-      'description' => 'Standing operations partner (fractional chief of staff) priced by team size: Solo $1,000/month, Crew (2-10 people) $1,500/month, Shop (11-25) $2,250/month, Company (26-50) $3,000/month, 51+ custom. Founding offer: first 5 clients get one tier down, locked in. Two working sessions a month, direct text access, shared progress hub. Video or in person across Oklahoma.'
+      'description' => 'Standing operations partner (fractional chief of staff) $1,500 to $8,000 per month depending on team size. Regular on-site sessions, usually weekly, a couple of hours each: hands-on training and implementation, whiteboarding new automations, debugging, and strategy. Direct text access, shared progress hub. On site across Oklahoma.'
     ];
   } elseif ($slug === 'assessment') {
     $serviceSchema['offers'] = [
@@ -416,7 +416,7 @@ if ($page->slug() === 'stillwater-ai-consultant') {
     '@type' => 'LocalBusiness',
     '@id' => $site->url() . '#stillwater-local',
     'name' => 'Shimmer Labs, AI Consultant in Stillwater, OK',
-    'description' => 'Local AI consultant for Stillwater and north-central Oklahoma small businesses. Free AI office hours every Tuesday and Thursday at WorkIT, a paid Operations Assessment, a done-with-you AI Concierge priced by team size from $1,000 a month, and Sidecar builds when a process is too big to build together.',
+    'description' => 'Local AI consultant for Stillwater and north-central Oklahoma small businesses. Free AI office hours every Tuesday and Thursday at WorkIT, a paid Operations Assessment, a done-with-you AI Concierge priced by team size from $1,500 a month, and Sidecar builds when a process is too big to build together.',
     'url' => $page->url(),
     'telephone' => '+1-405-880-6674',
     'email' => 'logan@shimmerlabs.co',
@@ -454,7 +454,7 @@ if ($page->slug() === 'stillwater-ai-consultant') {
     'parentOrganization' => [
       '@id' => $site->url() . '#organization'
     ],
-    'priceRange' => 'Free to $3,000 per month',
+    'priceRange' => 'Free to $8,000 per month',
     'sameAs' => [
       'https://www.linkedin.com/in/loganshimmer/',
       'https://github.com/shimmer-labs',
@@ -486,7 +486,7 @@ if (isset($cityServed[$page->slug()])) {
     'image' => url('assets/images/shimmer-labs-logo.png'),
     'address' => ['@type' => 'PostalAddress', 'streetAddress' => '901 S Main St, Suite 86', 'addressLocality' => 'Stillwater', 'addressRegion' => 'OK', 'postalCode' => '74074', 'addressCountry' => 'US'],
     'areaServed' => array_merge(array_map(fn($c) => ['@type' => 'City', 'name' => $c], $cs['cities']), [['@type' => 'State', 'name' => 'Oklahoma']]),
-    'priceRange' => 'Free to $3,000 per month',
+    'priceRange' => 'Free to $8,000 per month',
     'founder' => ['@id' => $site->url() . '#logan'],
     'parentOrganization' => ['@id' => $site->url() . '#organization'],
     'hasOfferCatalog' => ['@type' => 'OfferCatalog', 'name' => 'Services', 'itemListElement' => [

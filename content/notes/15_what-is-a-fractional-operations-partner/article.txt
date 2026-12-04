@@ -31,7 +31,7 @@ Text:
 
 The job is the recurring work that keeps a small business running and never makes the owner money directly. Quotes. Invoices. The schedule. The follow-up call that nobody remembers to make. The handoff from the person who sold the job to the person who does it.
 
-A normal month with one looks like this. Two working sessions, 45 minutes each, on your screen or at your counter. Session one, we map how a quote actually gets out the door today, every click and every text message. We cut the steps that exist only because they always have. Most 15-step processes only need nine. Then we hand the clean version to software, or to AI where a computer that can read and write earns its place.
+A normal month with one looks like this. A regular on-site session, usually weekly, a couple of hours, at your counter. Session one, we map how a quote actually gets out the door today, every click and every text message. We cut the steps that exist only because they always have. Most 15-step processes only need nine. Then we hand the clean version to software, or to AI where a computer that can read and write earns its place.
 
 Session two, the invoice that gets typed into QuickBooks twice. Same routine: audit, optimize, automate, in that order. Between sessions, you text when something breaks or a new mess shows up. Every session, every fix, and every next step gets logged in a shared hub, so you can see what the month produced.
 
@@ -75,7 +75,7 @@ We run the model as a ladder. Every step is optional, and every step is cheaper 
 |---|---|---|
 | Snapshot | One page: the five tasks eating your week and the first move. Office hours, a 30-minute call, or the website scanner. | Free |
 | <a href="/services/assessment">Operations Assessment</a> | A day in your business, process maps, an hours ledger, a written 90-day plan | $1,500 up to 10 people, $2,500 for 11 to 50. One time, half credited to the Concierge. |
-| <a href="/services/concierge">AI Concierge</a> | The standing partner: two 45-minute sessions a month, text access, shared hub, no contract | $1,000 to $3,000 a month by team size |
+| <a href="/services/concierge">AI Concierge</a> | The standing partner: regular on-site sessions, usually weekly, text access, shared hub, no contract | $1,500 to $8,000 a month by team size |
 | <a href="/services/sidecar">Sidecar</a> | We build and run a specific process for you | From $1,000 plus $250 a month |
 
 For context, an office manager runs about $67,000 a year loaded for a $40,000 hire. We did the math on <a href="/notes/ai-consultant-cost-per-employee">what the Concierge works out to per employee</a> if you want to check it. And if you've seen us call this an <a href="/notes/what-is-an-ai-concierge">AI concierge</a>, that's the same service. Same seat, two names.
@@ -107,11 +107,11 @@ Faq:
 -
   question: How many hours a month do you get?
   answer: >
-    With the AI Concierge, two 45-minute working sessions a month, plus direct text access between them with a reply within one business day. That's about an hour and a half of scheduled time, and the point is what gets fixed in it, not the hours. The Operations Assessment adds a full day in your business up front, and Sidecar work is scoped separately.
+    With the AI Concierge, regular on-site working sessions, usually weekly and a couple of hours each, plus direct text access between them with a reply within one business day. The point is what gets fixed in the sessions, not the hours. The Operations Assessment adds a full day in your business up front, and Sidecar work is scoped separately.
 -
   question: Do you need one if you already have an office manager?
   answer: >
-    Not always. If your office manager owns the process and it runs clean, you're fine. But often the office manager is the person typing the invoice twice, because nobody ever fixed the process they inherited. An operations partner fixes the process the office manager runs, and works with them, not around them. For comparison, an office manager costs about $67,000 a year loaded for a $40,000 hire, and the Concierge runs $1,000 to $3,000 a month with no contract.
+    Not always. If your office manager owns the process and it runs clean, you're fine. But often the office manager is the person typing the invoice twice, because nobody ever fixed the process they inherited. An operations partner fixes the process the office manager runs, and works with them, not around them. For comparison, an office manager costs about $67,000 a year loaded for a $40,000 hire, and the Concierge runs $1,500 to $8,000 a month with no contract.
 -
   question: What does "done with you" mean in practice?
   answer: >

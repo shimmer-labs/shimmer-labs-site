@@ -12,7 +12,7 @@ Seo_title: AI Consultant in Stillwater, Oklahoma: Local, In Person, Free Office 
 Updated: 2026-09-28
 ----
 
-Meta_description: Stillwater's local operations partner, with AI on the parts that deserve it. Free office hours at WorkIT, AI Concierge from $1,000/mo, and Sidecar builds.
+Meta_description: Stillwater's local operations partner, with AI on the parts that deserve it. Free office hours at WorkIT, AI Concierge from $1,500/mo, and Sidecar builds.
 
 ----
 
@@ -32,7 +32,7 @@ Hero_title: AI Consultant in Stillwater, Oklahoma
 
 ----
 
-Intro: Shimmer Labs is the operations partner that is actually in Stillwater, and the AI consultant when the work calls for one. Logan Shimmer, OSU class of '09, runs it from WorkIT on Main Street. Free AI office hours twice a week, a done-with-you AI Concierge priced by team size from $1,000 a month, and Sidecar builds when a process is too big to build together. No account managers, no Dallas agency, no chatbot pitch.
+Intro: Shimmer Labs is the operations partner that is actually in Stillwater, and the AI consultant when the work calls for one. Logan Shimmer, OSU class of '09, runs it from WorkIT on Main Street. Free AI office hours twice a week, a done-with-you AI Concierge priced by team size from $1,500 a month, and Sidecar builds when a process is too big to build together. No account managers, no Dallas agency, no chatbot pitch.
 
 ----
 
@@ -54,9 +54,9 @@ When office hours turns up more than one thing, or the work runs through several
 
 ## Keep going: the AI Concierge
 
-When you want a standing plan instead of a drop-in, the <a href="/services/concierge">AI Concierge</a> is two working sessions a month, text access to Logan between them, and a shared hub of everything we automate together. Every task goes through the same three steps: audit how you actually do it, cut the steps that don't need to exist, then automate what's left with you at the keyboard. In Stillwater, sessions happen at your shop when the process lives in the building.
+When you want a standing plan instead of a drop-in, the <a href="/services/concierge">AI Concierge</a> is regular on-site sessions, usually weekly, text access to Logan between them, and a shared hub of everything we automate together. Every task goes through the same three steps: audit how you actually do it, cut the steps that don't need to exist, then automate what's left with you at the keyboard. In Stillwater, sessions happen at your shop when the process lives in the building.
 
-It's priced by team size. $1,000 a month if it's just you, $1,500 for a crew of 2 to 10, $2,250 for a shop of 11 to 25, $3,000 for a company of 26 to 50. No contract. The next 5 clients get one tier down, locked in. We published <a href="/notes/ai-consultant-cost-per-employee">the per-employee math</a> so you can check our work.
+It's priced by team size, $1,500 to $8,000 a month. No contract. We published <a href="/notes/ai-consultant-cost-per-employee">the per-employee math</a> so you can check our work.
 
 ## When it's too big to build together: Sidecar
 
@@ -93,11 +93,11 @@ Faq:
 -
   question: What does an AI consultant cost in Stillwater?
   answer: >
-    Office hours are free. The AI Concierge runs $1,000 to $3,000 a month depending on team size, with no contract: two working sessions a month, in person when it helps, and direct text access in between. Sidecar builds start at $1,000 plus $250 a month to run. Agencies from Dallas or Austin quote retainers from $5,000 a month, mostly remote.
+    Office hours are free. The AI Concierge runs $1,500 to $8,000 a month depending on team size, with no contract: regular on-site sessions, usually weekly, and direct text access in between. Sidecar builds start at $1,000 plus $250 a month to run. Agencies from Dallas or Austin quote retainers from $5,000 a month, mostly remote.
 -
   question: Do I have to come to WorkIT?
   answer: >
-    No. Office hours are at WorkIT because it's a good table and it's free. Concierge sessions happen at your business when the process we're fixing lives in the building, and over video when it lives on a laptop. Anywhere in Stillwater or Payne County is a short drive.
+    No. Office hours are at WorkIT because it's a good table and it's free. Concierge sessions happen at your business, usually weekly. Anywhere in Stillwater or Payne County is a short drive.
 -
   question: Is Shimmer Labs an agency?
   answer: >

@@ -14,7 +14,7 @@ Text:
 
 ## TL;DR
 
-**Pick Shimmer Labs if** you run an Oklahoma business with 1 to 50 people, the office side still runs through you, and you want someone who fixes the process with you before anyone buys software. Start with a free Snapshot. If there's more than one thing to fix, the Operations Assessment is $1,500 to $2,500 one time. The AI Concierge is $1,000 to $3,000 a month by team size. Sidecar builds and runs the biggest piece for you.
+**Pick Shimmer Labs if** you run an Oklahoma business with 1 to 50 people, the office side still runs through you, and you want someone who fixes the process with you before anyone buys software. Start with a free Snapshot. If there's more than one thing to fix, the Operations Assessment is $1,500 to $2,500 one time. The AI Concierge is $1,500 to $8,000 a month by team size. Sidecar builds and runs the biggest piece for you.
 
 **Pick something else if** you're an enterprise with procurement, you need a full strategic reorganization, you only need a Zapier between two SaaS tools, you want a chatbot on your website, or you're not within a drive of Stillwater and the on-site part matters to you.
 
@@ -26,7 +26,7 @@ Text:
 |---|---|---|
 | What you get | An operations partner who sits at your counter, maps the work, and builds the fixes with you | An executive who runs operations strategy, hires, and reports to you a few days a month |
 | Scope | The recurring work: quotes, invoices, scheduling, follow-up, handoffs, and the software or AI that takes it off your plate | Org design, KPIs, leadership, vendor and hiring decisions |
-| Pricing | Assessment $1,500 to $2,500 once; Concierge $1,000 to $3,000 a month | Typically $5,000 to $15,000 a month |
+| Pricing | Assessment $1,500 to $2,500 once; Concierge $1,500 to $8,000 a month | Typically $5,000 to $15,000 a month |
 | Team size fit | 1 to 50 | Usually 20 and up |
 | Best for | Owners who still do the books and the schedule and want that to stop | Businesses with a management layer that needs running |
 
@@ -38,7 +38,7 @@ Text:
 |---|---|---|
 | What happens in a session | We open your QuickBooks, your inbox, or your scheduling board and fix a real process together | You talk through goals, mindset, and accountability |
 | What you leave with | A working fix, a written plan, or a prompt you can run tonight | Clarity, a plan, homework |
-| Pricing | Concierge $1,000 to $3,000 a month by team size | $500 to $3,000 a month |
+| Pricing | Concierge $1,500 to $8,000 a month by team size | $500 to $3,000 a month |
 | Best for | Owners who know what they want and need the work done | Owners who need to figure out what they want |
 
 **They win when** the bottleneck is in your head. **We win when** it's in your inbox.
@@ -50,7 +50,7 @@ Text:
 | Where it starts | With your process. We cut steps before we automate anything, and we tell you when AI isn't the answer | With the tool. The engagement is scoped as "AI implementation" before anyone has watched the work happen |
 | Who does the work | Logan, at your business, with you at the keyboard | An account manager, a strategist, and an offshore build team |
 | What you own | Everything. You built it with us, it runs on your accounts | Often a system you can't change without them |
-| Pricing | Assessment from $1,500; Concierge from $1,000 a month; Sidecar from $1,000 plus $250 a month | Retainers from $5,000 a month, mostly remote |
+| Pricing | Assessment from $1,500; Concierge from $1,500 a month; Sidecar from $1,000 plus $250 a month | Retainers from $5,000 a month, mostly remote |
 | Best for | Businesses with 1 to 50 people that want to understand what got built | Companies that want it done and don't need to understand it |
 
 **They win when** you have the budget and want to be hands-off entirely. **We win when** the owner needs to own it.
@@ -82,7 +82,7 @@ Text:
 |---|---|---|
 | True cost | Concierge $12,000 to $36,000 a year by team size | A $40,000 hire costs about $67,000 a year loaded |
 | What changes | The work gets smaller. The process gets shorter and the boring parts get automated | The work gets moved. Same process, different person doing it |
-| Availability | Two sessions a month plus text; automations run around the clock | 9 to 5, when not sick or on vacation |
+| Availability | Regular on-site sessions, usually weekly, plus text; automations run around the clock | 9 to 5, when not sick or on vacation |
 | Best for | Making the office side small enough that one person can run it | The judgment calls and the customer at the counter |
 
 **They win when** you need a human in the room. **We win when** the goal is to need fewer hours of one. Plenty of clients do both: we shrink the work, then they hire for what's left.
@@ -115,7 +115,7 @@ Text:
 |---|---|---|
 | Free Snapshot | $0 | One page: the five tasks eating your week and the first move |
 | Operations Assessment | $1,500 (up to 10 people) or $2,500 (11 to 50), one time, half credited | A day in your business, process maps, an hours ledger, a written 90-day plan |
-| AI Concierge | $1,000 to $3,000 a month by team size | Two working sessions a month, text access, every fix built with you |
+| AI Concierge | $1,500 to $8,000 a month by team size | Regular on-site sessions, usually weekly, text access, every fix built with you |
 | Sidecar | From $1,000 build plus $250 a month | One process built and run for you |
 | Fractional COO | $5,000 to $15,000 a month | Operations strategy and management |
 | AI automation agency | $5,000 a month and up | Done for you, mostly remote |

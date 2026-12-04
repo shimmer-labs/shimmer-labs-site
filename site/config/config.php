@@ -113,14 +113,15 @@ return [
   ],
 
   'ghl.teamSizes' => ['Just me', '2-10', '11-25', '26-50', '51-100', '100+'],
-  // AI Concierge pricing by team size (Sep 2026). Keys match ghl.teamSizes.
+  // AI Concierge tier names by team size. Keys match ghl.teamSizes. Pricing is
+  // $1,500 to $8,000/mo by team size, quoted per client (Dec 2026).
   'concierge.tiers' => [
-    'Just me' => ['name' => 'Solo',    'price' => 1000],
-    '2-10'    => ['name' => 'Crew',    'price' => 1500],
-    '11-25'   => ['name' => 'Shop',    'price' => 2250],
-    '26-50'   => ['name' => 'Company', 'price' => 3000],
-    '51-100'  => ['name' => 'Custom',  'price' => 4000],
-    '100+'    => ['name' => 'Custom',  'price' => 4000],
+    'Just me' => ['name' => 'Solo'],
+    '2-10'    => ['name' => 'Crew'],
+    '11-25'   => ['name' => 'Shop'],
+    '26-50'   => ['name' => 'Company'],
+    '51-100'  => ['name' => 'Custom'],
+    '100+'    => ['name' => 'Custom'],
   ],
   // Operations Assessment, one-time, by team size band (Sep 21 2026).
   'assessment.prices' => ['Just me' => 1500, '2-10' => 1500, '11-25' => 2500, '26-50' => 2500, '51-100' => 2500, '100+' => 2500],
@@ -432,13 +433,6 @@ return [
     $tierLabel = $tier === 'on-site'
       ? 'Prefers on-site sessions'
       : 'Mostly remote, on site when needed';
-    $tiers = option('concierge.tiers');
-    $priceTier = $tiers[$teamSize] ?? ['name' => 'Crew', 'price' => 1500];
-    // Founding offer (next 5 clients): one tier down, locked. Solo goes to $750.
-    $tierOrder = array_keys($tiers);
-    $idx = array_search($teamSize, $tierOrder, true);
-    $foundingPrice = $priceTier['name'] === 'Custom' ? $priceTier['price']
-      : ($idx === false || $idx === 0 ? 750 : $tiers[$tierOrder[$idx - 1]]['price']);
     $assessPrice = option('assessment.prices')[$teamSize] ?? 1500;
     $money = fn($n) => '$' . number_format($n);
     // Customer-facing words only: the site never says "Crew" or "Shop" to a lead.
@@ -449,8 +443,8 @@ return [
     };
     $priceLine = match ($startWith) {
       'assessment' => 'PRICING: Assessment ' . $money($assessPrice) . ' one time for a team of ' . $teamSize . ', half credited to your first Concierge month if you continue within 30 days',
-      'concierge'  => 'PRICING: AI Concierge ' . $money($foundingPrice) . '/mo for a team of ' . $teamSize . ' at the founding price (regular ' . $money($priceTier['price']) . '/mo), locked in',
-      default      => 'PRICING, IF IT HELPS: Assessment ' . $money($assessPrice) . ' one time, or the AI Concierge from ' . $money($foundingPrice) . '/mo for a team of ' . $teamSize . ' with the founding offer. Nothing is decided until we talk',
+      'concierge'  => 'PRICING: AI Concierge $1,500 to $8,000/mo by team size, quote for a team of ' . $teamSize . ' to be set on the call',
+      default      => 'PRICING, IF IT HELPS: Assessment ' . $money($assessPrice) . ' one time, or the AI Concierge at $1,500 to $8,000/mo by team size (team of ' . $teamSize . '). Nothing is decided until we talk',
     };
     $submittedAt = (new DateTime('now', new DateTimeZone('America/Chicago')))->format('M j, Y g:i A T');
     $intakeBlock =
@@ -501,7 +495,7 @@ return [
     // on the original contact pointing at this teammate instead.
     $pipe = option('ghl.pipeline');
     $oppName  = match ($startWith) { 'assessment' => 'Assessment', 'concierge' => 'Concierge', default => 'Snapshot call' };
-    $oppValue = match ($startWith) { 'assessment' => $assessPrice, 'concierge' => $foundingPrice, default => 0 };
+    $oppValue = match ($startWith) { 'assessment' => $assessPrice, 'concierge' => 1500, default => 0 };
     $existing = null;
     $chS = curl_init($base . '/opportunities/search?' . http_build_query([
       'location_id' => $loc, 'pipeline_id' => $pipe['id'], 'status' => 'open', 'q' => mb_substr($business, 0, 80), 'limit' => 20,

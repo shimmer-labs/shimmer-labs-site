@@ -20,7 +20,7 @@
             <a href="<?= url('services/concierge') ?>">
               <span class="menu-link-icon">🤝</span>
               <span class="menu-link-title">AI Concierge</span>
-              <span class="menu-link-price">from $1,000/mo · by team size</span>
+              <span class="menu-link-price">$1,500 to $8,000/mo · by team size</span>
             </a>
           </li>
           <li>
