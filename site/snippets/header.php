@@ -139,20 +139,22 @@
   <?php endif ?>
 </a>
         
-        <?php $isServicesActive = $page->parent()?->id() === 'services' || $page->id() === 'event-video'; ?>
+        <?php $isAssessment = $page->id() === 'services/assessment'; ?>
+        <?php $isServicesActive = $page->parent()?->id() === 'services' && !$isAssessment; ?>
         <ul class="nav-menu" role="menubar">
+          <li class="nav-menu__item" role="none">
+            <a href="<?= url('services/assessment') ?>" role="menuitem" <?php e($isAssessment, 'class="active"') ?>>Operations Assessment</a>
+          </li>
           <li class="nav-menu__item nav-menu__item--has-dropdown" role="none">
             <button type="button" class="nav-menu__trigger<?= $isServicesActive ? ' active' : '' ?>" role="menuitem" aria-haspopup="true" aria-expanded="false">
               Services
               <span class="nav-menu__caret" aria-hidden="true">▾</span>
             </button>
             <ul class="nav-dropdown" role="menu">
-              <li role="none"><a href="<?= url('services/assessment') ?>" role="menuitem">Operations Assessment</a></li>
               <li role="none"><a href="<?= url('services/concierge') ?>" role="menuitem">AI Concierge</a></li>
               <li role="none"><a href="<?= url('services/sidecar') ?>" role="menuitem">Sidecar</a></li>
               <li role="none"><a href="<?= url('services/custom-apps') ?>" role="menuitem">Custom Apps</a></li>
               <li role="none"><a href="<?= url('services/api-integrations') ?>" role="menuitem">API Integrations</a></li>
-              <li role="none"><a href="<?= url('event-video') ?>" role="menuitem">Event Videos</a></li>
             </ul>
           </li>
           <li class="nav-menu__item" role="none">

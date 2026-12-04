@@ -6,7 +6,7 @@ Seo_title: The AI Starter Kit: three AI helpers for your small business, set up 
 
 ----
 
-Meta_description: A short video course and prompt kit from Shimmer Labs. Set up Claude to draft your email replies, plan your week, and write your posts, in your voice. $299, one time.
+Meta_description: A short course and prompt kit from Shimmer Labs. Set up Claude to draft your email replies, plan your week, and write your posts, in your voice. $299, one time.
 
 ----
 

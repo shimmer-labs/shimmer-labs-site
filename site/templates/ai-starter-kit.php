@@ -96,9 +96,9 @@ snippet('header');
     <div class="container">
       <div class="sk-grid">
         <div>
-          <span class="sk-badge">Video course and prompt kit</span>
+          <span class="sk-badge">Course and prompt kit</span>
           <h1 class="sk-title">The AI Starter Kit: <span>three helpers, one afternoon.</span></h1>
-          <p class="sk-lede">Set up Claude to draft your email replies, plan your week, and write your posts. In your voice, with your rules. I walk you through every step on video and hand you every prompt I use.</p>
+          <p class="sk-lede">Set up Claude to draft your email replies, plan your week, and write your posts. In your voice, with your rules. I walk you through every step and hand you every prompt I use.</p>
           <div class="sk-actions">
             <a class="sk-btn" href="<?= $kitUrl ?>" target="_blank" rel="noopener">Get the kit in Main Street AI</a>
             <span class="sk-price">$299 <small>one time, no monthly fee</small></span>
@@ -106,10 +106,8 @@ snippet('header');
           <p class="sk-note">The course lives inside Main Street AI, my free community on Skool. Join the group, then open the Classroom.</p>
         </div>
         <div>
-          <video class="sk-video" autoplay muted loop playsinline preload="metadata" poster="<?= url('assets/starter-kit/content-guru-poster.jpg') ?>">
-            <source src="<?= url('assets/starter-kit/content-guru-loop.mp4') ?>" type="video/mp4">
-          </video>
-          <p class="sk-caption">From Lesson 4. Two photos and one sentence in, a post for each channel out. Sped up.</p>
+          <img class="sk-video" src="<?= url('assets/starter-kit/content-guru-poster.jpg') ?>" alt="The Content Guru helper turning two photos and one sentence into a post for each channel" loading="lazy">
+          <p class="sk-caption">From Lesson 4. Two photos and one sentence in, a post for each channel out.</p>
         </div>
       </div>
     </div>
@@ -144,7 +142,7 @@ snippet('header');
       <h2 class="sk-h2">What's in the kit</h2>
       <p class="sk-sub">Everything I use, nothing held back.</p>
       <ul class="sk-list">
-        <li>Six short videos. You watch me build each one, mistakes and all.</li>
+        <li>Six short lessons. You follow along as I build each one, mistakes and all.</li>
         <li>Every prompt, ready to copy and paste.</li>
         <li>A Brand Kit you build first, so you only explain your business once.</li>
         <li>My own files as examples, so you can see what a finished one looks like.</li>
@@ -178,7 +176,7 @@ snippet('header');
   <section class="sk-close">
     <div class="container">
       <h2>Ready to get your week back?</h2>
-      <p>Join Main Street AI for free, open the Classroom, and start with the first video.</p>
+      <p>Join Main Street AI for free, open the Classroom, and start with the first lesson.</p>
       <a class="sk-btn" href="<?= $kitUrl ?>" target="_blank" rel="noopener">Get the kit in Main Street AI</a>
     </div>
   </section>

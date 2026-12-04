@@ -125,7 +125,7 @@ return [
   // Operations Assessment, one-time, by team size band (Sep 21 2026).
   'assessment.prices' => ['Just me' => 1500, '2-10' => 1500, '11-25' => 2500, '26-50' => 2500, '51-100' => 2500, '100+' => 2500],
   'ghl.startWith' => ['assessment', 'concierge', 'not-sure'],
-  'ghl.conciergeTiers' => ['video', 'in-person'],
+  'ghl.conciergeTiers' => ['on-site', 'mostly-remote'],
   'ghl.pipeline' => ['id' => '416qDXyImHwG7lcm3cEC', 'leadStageId' => '032fa7d2-53bc-4cb3-887b-348e696c67e5'],
 
   // GHL API (Private Integration Token) config for the API-method guides.
@@ -429,9 +429,9 @@ return [
       return [$code, $resp, $err];
     };
 
-    $tierLabel = $tier === 'in-person'
-      ? 'Prefers in-person sessions'
-      : 'Prefers video sessions';
+    $tierLabel = $tier === 'on-site'
+      ? 'Prefers on-site sessions'
+      : 'Mostly remote, on site when needed';
     $tiers = option('concierge.tiers');
     $priceTier = $tiers[$teamSize] ?? ['name' => 'Crew', 'price' => 1500];
     // Founding offer (next 5 clients): one tier down, locked. Solo goes to $750.
@@ -687,6 +687,14 @@ return [
           : false;
       }
     ],
+    // Retired page: /event-video -> /services/assessment
+    [
+      'pattern' => 'event-video',
+      'action'  => function() {
+        header('Location: ' . url('services/assessment'), true, 301);
+        exit;
+      }
+    ],
     // Legacy redirect: /projects -> /case-studies
     [
       'pattern' => 'projects',
@@ -820,7 +828,6 @@ return [
           'notes/stop-re-explaining-to-ai',
           'notes/ai-employee-schedule',
           'office-hours',
-          'event-video',
           'ai-starter-kit',
           'presentations',
         ];

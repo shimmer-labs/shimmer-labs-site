@@ -44,12 +44,6 @@
               <span class="menu-link-price">$2,500 – $7,000</span>
             </a>
           </li>
-          <li>
-            <a href="<?= url('event-video') ?>">
-              <span class="menu-link-icon">🎬</span>
-              <span class="menu-link-title">Event Videos</span>
-            </a>
-          </li>
         </ul>
       </div>
 

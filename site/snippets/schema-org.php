@@ -658,7 +658,7 @@ $videoMeta = [
 ];
 $videos = [];
 $tpl = $page->intendedTemplate()->name();
-$videoUrl = $page->video_url()->isNotEmpty() ? $page->video_url()->value() : ($tpl === 'event-video' ? 'https://www.youtube.com/embed/31U-SAh8NLM?rel=0' : '');
+$videoUrl = $page->video_url()->isNotEmpty() ? $page->video_url()->value() : '';
 if ($videoUrl !== '') {
   $key = null;
   if (preg_match('~vimeo\.com/video/(\d+)~', $videoUrl, $m)) { $key = 'vimeo:' . $m[1]; $embed = 'https://player.vimeo.com/video/' . $m[1]; }

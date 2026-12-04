@@ -104,8 +104,8 @@
             <label for="tier">How do you prefer to meet?</label>
             <select name="tier" id="tier" required>
               <option value="" disabled selected>Pick one</option>
-              <option value="video">Video sessions</option>
-              <option value="in-person">In person (we're in Stillwater and get around Oklahoma)</option>
+              <option value="on-site">On site (we're in Stillwater and get around Oklahoma)</option>
+              <option value="mostly-remote">Mostly remote, on site when needed</option>
             </select>
           </div>
 
