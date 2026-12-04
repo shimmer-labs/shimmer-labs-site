@@ -117,4 +117,4 @@ Faq:
 -
   question: What does it cost?
   answer: >
-    The Snapshot is free at office hours or on a 30-minute call. The Operations Assessment is $1,500 for up to 10 people. The AI Concierge starts at $1,000 a month. Sidecar builds start at $1,000 plus $250 a month to run, half up front and half at go-live. The full math, including when it's not worth it, is in the cost note.
+    The Snapshot is free at office hours or on a 30-minute call. The Operations Assessment is $1,500 for up to 10 people. The AI Concierge runs $1,500 to $8,000 a month by team size. Sidecar builds start at $1,000 plus $250 a month to run, half up front and half at go-live. The full math, including when it's not worth it, is in the cost note.
