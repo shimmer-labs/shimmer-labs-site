@@ -32,6 +32,8 @@
   </div>
 </section>
 
+<?php snippet('credentials') ?>
+
 <!-- Final CTA -->
 <section class="cta-final">
   <div class="container">

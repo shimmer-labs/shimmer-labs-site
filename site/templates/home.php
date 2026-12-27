@@ -44,6 +44,8 @@
 <!-- Social Proof -->
 <?php snippet('social-proof', ['clients' => $page->clients()]) ?>
 
+<?php snippet('credentials') ?>
+
 <!-- Build Section: the engagement ladder -->
 <section id="build" class="build-section">
   <div class="container">

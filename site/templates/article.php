@@ -39,6 +39,8 @@
   </section>
 </main>
 
+<?php if ($page->credentials()->toBool()) snippet('credentials') ?>
+
 <?php snippet('related-links') ?>
 
 <?php snippet('scanner-inline') ?>

@@ -39,15 +39,13 @@ A deeper interview-led narrative is in progress.
 
 ## Teaching and credentials
 
-**2026 Google Data Center Community AI Fellow.** Selected for the <a href="/notes/google-data-center-community-ai-fellowship">Google Data Center Community AI Fellowship</a>, powered by Watson Institute, a program for community leaders using AI to build local solutions in the towns where Google runs data centers. Stillwater is one of them.
-
-OSU class of '09 alum. AI for Industry microcredential through <a href="https://ceat.catalog.instructure.com/browse/ai/courses/ai-literacy-and-application-for-technical-professionals" rel="noopener" target="_blank">**OSU CEAT Professional Development**</a>, an applied course on using AI inside technical organizations.
+OSU class of '09 alum.
 
 Currently teaching **AI & Marketing** in the <a href="https://www.stillwaterchamber.org/economic-development/small-business-university" rel="noopener" target="_blank">**Stillwater Chamber of Commerce's Small Business University**</a> program. Local owners learn what AI can actually do for their shop, without the hype, without getting stuck with one company's product, and without the security mistakes that keep showing up in the headlines.
 
 ## Talks
 
-Guest lecturer for Dr. Victoria Antin Yates's Intro to Entrepreneurship course at OSU's Spears School of Business (October 2026, 110 students, <a href="/notes/how-to-find-an-overlooked-customer">recap and slides</a>), and for the School of Entrepreneurship through the <a href="/riata-center/">Riata Center</a> (September 2026). Stillwater Chamber <a href="/business-at-lunch/">Business @ Lunch</a> on AI fraud prevention (August 2026). Meridian Technology Center, "AI for the Boring Parts of Your Business" (2025).
+The Google fellowship, the OSU course, the OSU guest lectures and the Chamber talk are <a href="#credentials">further down this page</a>, and the slides are on <a href="/presentations">Presentations</a>. Before those: "AI for the Boring Parts of Your Business" at Meridian Technology Center (2025).
 
 ## The other business: Techie Grandkid
 

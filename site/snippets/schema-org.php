@@ -168,16 +168,6 @@ if ($page->intendedTemplate()->name() === 'about') {
       ['@type' => 'EducationalEvent', 'name' => 'Guest lecture, Intro to Entrepreneurship (EEE 2023)', 'startDate' => '2026-10-01', 'location' => ['@type' => 'Place', 'name' => 'Legacy Hall, Oklahoma State University', 'address' => ['@type' => 'PostalAddress', 'addressLocality' => 'Stillwater', 'addressRegion' => 'OK']], 'organizer' => ['@type' => 'Organization', 'name' => 'Spears School of Business, Oklahoma State University'], 'url' => $site->url() . '/intro-entrepreneurship/'],
       ['@type' => 'EducationalEvent', 'name' => 'Business in the Age of AI, School of Entrepreneurship guest talk', 'startDate' => '2026-09-24', 'location' => ['@type' => 'Place', 'name' => 'Riata Center for Innovation and Entrepreneurship, Oklahoma State University', 'address' => ['@type' => 'PostalAddress', 'addressLocality' => 'Stillwater', 'addressRegion' => 'OK']], 'url' => $site->url() . '/riata-center/'],
     ],
-    'hasCredential' => [
-      '@type' => 'EducationalOccupationalCredential',
-      'name' => 'AI for Industry Microcredential',
-      'credentialCategory' => 'Microcredential',
-      'recognizedBy' => [
-        '@type' => 'CollegeOrUniversity',
-        'name' => 'Oklahoma State University CEAT Professional Development'
-      ],
-      'url' => 'https://ceat.catalog.instructure.com/browse/ai/courses/ai-literacy-and-application-for-technical-professionals'
-    ],
     'sameAs' => [
       'https://www.linkedin.com/in/loganshimmer/',
       'https://github.com/shimmer-labs'

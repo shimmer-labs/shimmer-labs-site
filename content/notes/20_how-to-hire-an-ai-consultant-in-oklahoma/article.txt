@@ -14,6 +14,10 @@ Eyebrow: Notes
 
 ----
 
+Credentials: true
+
+----
+
 Date: 2026-12-27
 
 ----
@@ -34,7 +38,7 @@ You may not need a consultant. These are the places we'd send a friend.
 - **Oklahoma SBDC.** The <a href="https://www.oksbdc.org/about/" rel="noopener">Small Business Development Centers</a> give no-cost, confidential advice to businesses of any size or stage. They aren't an AI shop. They're good at the question underneath, which is whether this is even the right problem to spend money on.
 - **Your technology center.** Oklahoma's <a href="https://oklahoma.gov/careertech/about/delivery-arms/business-and-industry-training.html" rel="noopener">CareerTech centers</a> build training around one business, at their place or yours, starting around three hours. Ask what a half day on AI for your crew would cost. In Stillwater that's Meridian, where we've taught.
 - **Oklahoma Manufacturing Alliance.** If you make things, <a href="https://www.nist.gov/mep/centers/oklahoma-manufacturing-alliance" rel="noopener">they work with manufacturers in all 77 counties</a>, and bringing in new technology is part of the job.
-- **OSU's online course.** <a href="https://ceat.catalog.instructure.com/browse/ai/courses/ai-literacy-and-application-for-technical-professionals" rel="noopener">AI Literacy and Application for Technical Professionals</a> is $499 and you go at your own speed. It's built for engineers and technicians. Logan helped write it, so weigh that how you like.
+- **OSU's online course.** <a href="https://ceat.catalog.instructure.com/browse/ai/courses/ai-literacy-and-application-for-technical-professionals" rel="noopener">AI Literacy and Application for Technical Professionals</a> is $499 and you go at your own speed. It's built for engineers and technicians. Logan developed the curriculum with OSU, so weigh that how you like.
 - **Our office hours.** Free, on Tuesdays and Thursdays in Stillwater. Bring one task. <a href="/office-hours">Times and directions are here</a>.
 
 If one of those fixes it, stop there and keep your money.
