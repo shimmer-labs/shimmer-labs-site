@@ -93,6 +93,8 @@ We've seen a lot of quotes come through office hours. These are the ones that sh
 - **You don't own what gets built.** If the automations live in their accounts, you're renting your own operations. Every account, every workflow, every login should be yours.
 - **No one comes to the building.** Processes live in the building. Someone has to watch how the work actually happens, not how the owner describes it on a Zoom call.
 
+Shopping around? We wrote down <a href="/notes/how-to-hire-an-ai-consultant-in-oklahoma">who helps for free in Oklahoma, and eight questions to ask anybody you hire</a>.
+
 ## Start free
 
 The first step costs nothing and doesn't require a sales call. Come to <a href="/office-hours">office hours</a> on Tuesdays and Thursdays from 2 to 3 PM at WorkIT, 901 S Main St in Stillwater. If you'd rather not drive, book a 30-minute call or run your site through the website scanner. Either way you get the Snapshot: one page with the five tasks eating your week and the first move. If it's useful, the <a href="/intake">intake form</a> is the next door.

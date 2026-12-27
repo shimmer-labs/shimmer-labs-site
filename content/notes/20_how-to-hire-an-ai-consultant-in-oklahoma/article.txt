@@ -1,0 +1,109 @@
+Title: How do I hire an AI consultant in Oklahoma?
+
+----
+
+Seo_title: Oklahoma AI Consultant: Who Helps for Free, and 8 Questions to Ask
+
+----
+
+Meta_description: Hiring an AI consultant in Oklahoma? Start with the people who help for free. Then ask these eight questions before you sign, including to us.
+
+----
+
+Eyebrow: Notes
+
+----
+
+Date: 2026-12-27
+
+----
+
+Updated: 2026-12-27
+----
+
+Intro: Start with the help that's free, because Oklahoma has a good bit of it. If you still want to hire somebody, pick one job, ask the eight questions below, and pay for something small first. We're one of the people you could hire, so ask us the same eight.
+
+----
+
+Text:
+
+## Try the free and cheap help first
+
+You may not need a consultant. These are the places we'd send a friend.
+
+- **Oklahoma SBDC.** The <a href="https://www.oksbdc.org/about/" rel="noopener">Small Business Development Centers</a> give no-cost, confidential advice to businesses of any size or stage. They aren't an AI shop. They're good at the question underneath, which is whether this is even the right problem to spend money on.
+- **Your technology center.** Oklahoma's <a href="https://oklahoma.gov/careertech/about/delivery-arms/business-and-industry-training.html" rel="noopener">CareerTech centers</a> build training around one business, at their place or yours, starting around three hours. Ask what a half day on AI for your crew would cost. In Stillwater that's Meridian, where we've taught.
+- **Oklahoma Manufacturing Alliance.** If you make things, <a href="https://www.nist.gov/mep/centers/oklahoma-manufacturing-alliance" rel="noopener">they work with manufacturers in all 77 counties</a>, and bringing in new technology is part of the job.
+- **OSU's online course.** <a href="https://ceat.catalog.instructure.com/browse/ai/courses/ai-literacy-and-application-for-technical-professionals" rel="noopener">AI Literacy and Application for Technical Professionals</a> is $499 and you go at your own speed. It's built for engineers and technicians. Logan helped write it, so weigh that how you like.
+- **Our office hours.** Free, on Tuesdays and Thursdays in Stillwater. Bring one task. <a href="/office-hours">Times and directions are here</a>.
+
+If one of those fixes it, stop there and keep your money.
+
+## Pick the job before you pick the person
+
+"We should be doing something with AI" isn't a job. It's how you end up paying for a slide deck. Fill in this sentence before you call anybody:
+
+> Every week, [who] spends [how many hours] on [what], and it goes wrong when [what happens].
+
+"Every week, Dana spends six hours typing supplier invoices into QuickBooks, and it goes wrong when the freight line gets missed." Anybody good can work with that. If you can't fill in the blanks yet, our <a href="/automate-first">pages by trade</a> name the three jobs we'd look at first in yours.
+
+## Eight questions to ask before you sign
+
+Ask them out loud. How somebody answers tells you as much as what they say.
+
+1. **What would you fix first, and why that one?** You want a job from your own shop. "An AI strategy" isn't a job.
+2. **Can I call somebody you did this for?** A real name and a phone number. A page of logos isn't the same thing.
+3. **Whose accounts will it live in?** Yours, with your logins. Otherwise you're renting your own business.
+4. **What happens to it if we stop working together?** It should keep running, and you should know how to turn it off.
+5. **Who checks the work before it goes to a customer or into the books?** The right answer has a person in it.
+6. **What customer information will it see, and where does that go?** They should name the tools and be able to show you the privacy settings.
+7. **What's the price, and what do I have in my hands at the end?** Get both on paper before any work starts.
+8. **What should we not use AI for?** If they can't think of anything, they're selling.
+
+## When to walk away
+
+- **They promise you'll make money.** In 2024 the <a href="https://www.ftc.gov/news-events/news/press-releases/2024/09/ftc-announces-crackdown-deceptive-ai-claims-schemes" rel="noopener">Federal Trade Commission went after companies</a> selling "AI-powered" online stores with big income claims. The FTC says one of them cost people at least $25 million.
+- **They won't start small.** Asking for a year up front, before they've fixed one thing, puts all the risk on you.
+- **They've never asked to see the work.** You can't fix a process from a phone call about it.
+- **You can't find them.** If they say they're an Oklahoma company, look them up in the Oklahoma Secretary of State's business search.
+
+## Do you need somebody local?
+
+Not always. If the whole job happens on a screen, somebody good in another state can do it.
+
+Local matters when the job lives in a building: paper on a counter, a whiteboard, a truck, a crew that hands things to each other. Somebody has to stand there and watch. That's how we like to work. We're in <a href="/stillwater-ai-consultant">Stillwater</a>, and we'll drive to <a href="/oklahoma-city-ai-consultant">Oklahoma City</a> or <a href="/tulsa-ai-consultant">Tulsa</a> to do it. If your job doesn't need that, don't pay extra for the drive.
+
+## Got two quotes? Use this
+
+Take out names, account numbers and anything private first. Then paste this into whatever AI tool you already use, with both quotes under it.
+
+> I own a small business in Oklahoma. Below are two quotes from AI consultants. Make a table with one row for each of these: what gets built or fixed, what I have in my hands at the end, total cost for the first 12 months, whose accounts it lives in, what happens if I cancel, who checks the work, and what I have to do myself. If a quote doesn't say, write "doesn't say." Don't guess and don't pick a winner. Then list the five questions I should send back to each one.
+
+The "doesn't say" boxes are your next phone call.
+
+## Start with one small job
+
+Pick the sentence you wrote at the top. Pay to get that one job fixed, with a price and an end date. Count the hours before and after. If it worked, you'll know who to call for the next one.
+
+If you'd like that to be us, <a href="/intake">fill out the intake form</a>. We <a href="/notes/how-much-does-an-ai-consultant-cost">publish our prices</a>, so you can look before you talk to anybody.
+
+----
+
+Faq:
+
+-
+  question: How much does an AI consultant cost in Oklahoma?
+  answer: >
+    It depends on how they bill: by the hour, by the project, or by the month. We put our own numbers, and the break-even math, in <a href="/notes/how-much-does-an-ai-consultant-cost">what an AI consultant costs a small business</a>. Whoever you talk to, ask for the total over 12 months, because that's the number you can compare.
+-
+  question: Is there free AI help for small businesses in Oklahoma?
+  answer: >
+    Yes. The Oklahoma SBDC gives no-cost, confidential business advice, and our office hours in Stillwater are free every Tuesday and Thursday. Technology centers train crews too, though you'll want to ask them the price.
+-
+  question: Should I hire a consultant or train my own people?
+  answer: >
+    Train first if the work is writing, looking things up, or cleaning up spreadsheets. A half day of practice goes a long way there. Hire somebody when the job runs through several people or several programs, and nobody in the building has time to untangle it.
+-
+  question: What should I have ready for a first call?
+  answer: >
+    One job, the hours it eats, the names of the programs it touches, and one real example, like an invoice or a schedule. That's enough for a good consultant to tell you whether they can help.

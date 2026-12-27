@@ -56,7 +56,7 @@ When office hours turns up more than one thing, or the work runs through several
 
 When you want a standing plan instead of a drop-in, the <a href="/services/concierge">AI Concierge</a> is regular on-site sessions, usually weekly, text access to Logan between them, and a shared hub of everything we automate together. Every task goes through the same three steps: audit how you actually do it, cut the steps that don't need to exist, then automate what's left with you at the keyboard. In Stillwater, sessions happen at your shop when the process lives in the building.
 
-It's priced by team size, $1,500 to $8,000 a month. No contract. We published <a href="/notes/ai-consultant-cost-per-employee">the per-employee math</a> so you can check our work.
+It's priced by team size, $1,500 to $8,000 a month. No contract. We published <a href="/notes/ai-consultant-cost-per-employee">the per-employee math</a> so you can check our work. Comparing us with somebody else? Good. Here are <a href="/notes/how-to-hire-an-ai-consultant-in-oklahoma">eight questions to ask both of us</a>.
 
 ## When it's too big to build together: Sidecar
 
