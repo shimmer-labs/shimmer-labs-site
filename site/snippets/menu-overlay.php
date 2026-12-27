@@ -30,20 +30,6 @@
               <span class="menu-link-price">built and run for you</span>
             </a>
           </li>
-          <li>
-            <a href="<?= url('services/custom-apps') ?>">
-              <span class="menu-link-icon">⚡</span>
-              <span class="menu-link-title">Custom Apps</span>
-              <span class="menu-link-price">Web from $15k · iOS from $20k</span>
-            </a>
-          </li>
-          <li>
-            <a href="<?= url('services/api-integrations') ?>">
-              <span class="menu-link-icon">🔌</span>
-              <span class="menu-link-title">API Integrations</span>
-              <span class="menu-link-price">$2,500 – $7,000</span>
-            </a>
-          </li>
         </ul>
       </div>
 

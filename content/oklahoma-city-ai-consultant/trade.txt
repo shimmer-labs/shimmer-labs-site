@@ -9,10 +9,10 @@ Seo_title: AI Consultant in Oklahoma City Who Shows Up In Person
 
 ----
 
-Updated: 2026-09-28
+Updated: 2026-12-27
 ----
 
-Meta_description: An operations partner who shows up in person in Oklahoma City, with AI on the parts that deserve it. From $1,500/mo by team size, no contracts.
+Meta_description: We drive to your Oklahoma City shop and fix quotes, invoices, and scheduling with you at the counter. From $1,500/mo by team size, no contracts.
 
 ----
 
@@ -55,9 +55,13 @@ The same things eating every small business's week:
 
 If a task is mostly reading, understanding, and typing, a computer does it better now. Our job is finding those tasks in your business and handing them off, one per session, permanently.
 
-## What we see in Oklahoma City
+## Where you'll run into us in Oklahoma City
 
-Oklahoma City is about 65 miles and a little over an hour from our office, Highway 51 to I-35, so a morning session at your shop in Edmond, Moore, Norman, Yukon, or Midwest City is a normal Tuesday for us, not a special trip. The businesses that find us from the metro are the same shapes we see at home, just bigger: HVAC and roofing companies whose office can't keep up after a hail week, property managers with hundreds of doors and one inbox, contractors running job costing out of a truck, and small oil and gas operators with month-end living in WolfePak. We meet at your business. If you're not sure which task to start with, our pages for <a href="/automate-first/hvac-companies">HVAC companies</a>, <a href="/automate-first/roofers">roofers</a>, <a href="/automate-first/property-managers">property managers</a>, <a href="/automate-first/contractors">contractors</a>, and <a href="/automate-first/oil-and-gas-operators">oil and gas operators</a> are the short version of the first session.
+Some of our Oklahoma City time is at The Verge, the startup hub on Robinson downtown. We were there for pitch night in July 2026, in the room with founders explaining their businesses out loud, and we've been to the AI meetup it runs with Techlahoma. If you're headed to one of those, come find Logan and bring the task that eats your week. It's the same conversation we have at <a href="/office-hours">our free office hours</a> in Stillwater.
+
+## How we work in Oklahoma City
+
+Oklahoma City is about 65 miles and a little over an hour from our office, Highway 51 to I-35, so a morning session at your shop in Edmond, Moore, Norman, Yukon, or Midwest City is an easy drive for us. The metro businesses this fits best are the ones buried in paperwork: HVAC and roofing companies whose office can't keep up after a hail week, property managers with hundreds of doors and one inbox, contractors running job costing out of a truck, and small oil and gas operators with month-end living in WolfePak. We meet at your business. If you're not sure which task to start with, our pages for <a href="/automate-first/hvac-companies">HVAC companies</a>, <a href="/automate-first/roofers">roofers</a>, <a href="/automate-first/property-managers">property managers</a>, <a href="/automate-first/contractors">contractors</a>, and <a href="/automate-first/oil-and-gas-operators">oil and gas operators</a> are the short version of the first session.
 
 ## The proof
 
@@ -88,7 +92,7 @@ Faq:
 -
   question: Do you actually come to Oklahoma City?
   answer: >
-    Yes. We're based in Stillwater, about an hour up I-35, and we regularly work on site in Oklahoma City when the process we're fixing lives in the building. Sessions are usually weekly and at your business, plus direct text access in between.
+    Yes. We're based in Stillwater, about an hour up I-35, and we come to you when the process we're fixing lives in the building. Sessions are usually weekly and at your business, plus direct text access in between.
 -
   question: What does an AI consultant cost in Oklahoma City?
   answer: >

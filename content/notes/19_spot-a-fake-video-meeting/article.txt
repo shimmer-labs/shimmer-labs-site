@@ -1,0 +1,94 @@
+Title: How do I spot a fake video meeting?
+
+----
+
+Seo_title: How to Spot a Fake Video Meeting: 6 Checks Before You Act
+
+----
+
+Meta_description: A fake meeting can show real faces and real voices. Six quick checks for a fake Zoom or Teams call, and the one habit that stops the money leaving.
+
+----
+
+Date: 2026-12-27
+
+----
+
+Updated: 2026-12-27
+----
+
+Intro: If someone on a video call wants money, a login, or an install, end the call and phone them on a number you already have. That one habit beats every fake meeting we know of. Here's what the fakes look like and what to check.
+
+----
+
+Text:
+
+## The meeting where every face was fake
+
+In January 2024 a finance worker at Arup, the British engineering firm, got a message that looked like it came from the company's CFO about a confidential transaction. Then came a video meeting. The CFO was on it, and so were several coworkers.
+
+None of them were real. The worker made a string of transfers to five Hong Kong bank accounts, about $25 million in all, and only learned the truth after checking with headquarters. <a href="https://www.cfodive.com/news/scammers-siphon-25m-engineering-firm-arup-via-ai-deepfake-cfo/716501/" rel="noopener">CFO Dive has the full story</a>.
+
+Notice what caught it: one check, outside the meeting. It just came after the money left.
+
+## Fake meetings come in three kinds
+
+1. **The fake person.** A boss, vendor, or client who looks and sounds right and wants money moved. Sometimes it's a deepfake. Sometimes it's lazier than that: <a href="https://www.ic3.gov/PSA/2022/PSA220216" rel="noopener">the FBI has warned about</a> a still photo of the CEO, no sound, "my audio isn't working," and instructions typed in the chat.
+2. **The fake invite.** An urgent link to a page that looks like Zoom or Teams. It says you need an update before you can join. The "update" hands over your computer. <a href="https://bulletins.ncrec.gov/tech-corner-video-conferencing-scams-targeting-brokers-and-consumers/" rel="noopener">North Carolina's real estate commission has warned its brokers</a> about exactly this.
+3. **The fake helper.** Someone in the meeting says they're from Zoom or IT and asks to take control of your screen.
+
+## Six checks before you act
+
+1. **Were you expecting it?** If the invite came out of nowhere, ask the person about it by phone or text, on a number you already have. Don't reply to the invite.
+2. **Where does the link go?** Read the address before you click. If you're not sure, open Zoom or Teams yourself, or send your own link instead.
+3. **Is it asking you to install something?** Stop. Get updates from the app itself or the company's own site, never from a meeting invite.
+4. **Is the "boss" avoiding a normal conversation?** Camera stuck, sound broken, everything typed in the chat. Offer to call them right back.
+5. **Does it want you to act now and keep quiet?** Rush plus secrecy is the whole trick. A real boss can wait ten minutes while you check.
+6. **Does it end in money, a login, or your screen?** Then the meeting doesn't count as proof. Hang up and call the number you know.
+
+## Can't I just look for glitches?
+
+You can look. The FBI and the American Bankers Association <a href="https://www.ic3.gov/Outreach/Brochures/2025-ABA-Foundation-Deep-Fake-Infographic.pdf" rel="noopener">list a few tells</a>: blurry or warped faces, strange blinking, odd teeth or hair, sound that doesn't match the lips, a flat voice, shadows in the wrong place.
+
+If you see one, take it seriously. If you don't, it proves nothing. We made a short fake video of a local leader for a Stillwater Chamber talk, with her okay. It took about two minutes and a few photos, using AI tools anybody can open. The fakes keep getting better. The phone call back works no matter how good they get.
+
+## A rule you can hand your team today
+
+Read this out loud at your next staff meeting:
+
+> Nobody here will ever approve a payment, a new bank account, or a password over a video call. If a call asks for one, hang up and phone that person on the number in our contacts. You will never be in trouble for checking.
+
+The last sentence matters most. People skip the check because they're afraid of annoying the boss.
+
+## If you already clicked or paid
+
+- **Sent money?** Call your bank right now and ask them to recall it. Then report it to the FBI at ic3.gov.
+- **Installed something, or gave someone your screen?** Take that computer off the internet, then change your passwords from a different one.
+- **Tell your people.** Whoever did it may try the next person in the office.
+
+## Got a weird one? Bring it to office hours
+
+If an invite or a call smells off, bring it to our free <a href="/office-hours">AI office hours</a>. Tuesdays and Thursdays, 2 to 3 PM, at WorkIT, 901 S Main St, Suite 86, in Stillwater. No RSVP. We'll look at it with you.
+
+This page grew out of one slide in our Stillwater Chamber talk, <a href="/business-at-lunch/">AI for Every Business</a>. For the emails, texts, and phone calls that use the same moves, read <a href="/notes/spot-ai-scams">how to spot an AI scam before it costs you</a>.
+
+----
+
+Faq:
+
+-
+  question: Can a fake video call happen live, with a real conversation?
+  answer: >
+    Treat it as yes. Don't rely on asking the person to wave or turn their head. Hang up and call them on a number you already have. If it was really them, you lost two minutes.
+-
+  question: How do I know if a Zoom or Teams invite is fake?
+  answer: >
+    Be careful if you weren't expecting it, if the web address isn't one you know, or if it wants you to install an update to join. Ask the person who supposedly sent it, by phone or text, before you click.
+-
+  question: What should I do during the call if I think it's fake?
+  answer: >
+    Say you need to step away and leave. You don't have to accuse anybody. Then phone the real person on the number in your own contacts.
+-
+  question: Can someone in Stillwater look at a suspicious meeting with me?
+  answer: >
+    Yes. Bring it to our free AI office hours at WorkIT, Tuesdays and Thursdays from 2 to 3 PM. If money has already moved, call your bank first.

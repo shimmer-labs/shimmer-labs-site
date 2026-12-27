@@ -153,8 +153,6 @@
             <ul class="nav-dropdown" role="menu">
               <li role="none"><a href="<?= url('services/concierge') ?>" role="menuitem">AI Concierge</a></li>
               <li role="none"><a href="<?= url('services/sidecar') ?>" role="menuitem">Sidecar</a></li>
-              <li role="none"><a href="<?= url('services/custom-apps') ?>" role="menuitem">Custom Apps</a></li>
-              <li role="none"><a href="<?= url('services/api-integrations') ?>" role="menuitem">API Integrations</a></li>
             </ul>
           </li>
           <li class="nav-menu__item" role="none">

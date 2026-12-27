@@ -260,4 +260,4 @@ fields:
     type: url
     label: Service Link
     default: /services/sidecar
-    help: Link to the relevant service (sidecar, custom-apps, api-integrations).
+    help: Link to the relevant service (sidecar, concierge, assessment).

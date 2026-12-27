@@ -9,10 +9,10 @@ Seo_title: AI Consultant in Tulsa Who Shows Up In Person
 
 ----
 
-Updated: 2026-09-28
+Updated: 2026-12-27
 ----
 
-Meta_description: An operations partner who shows up in person in Tulsa, with AI on the parts that deserve it. From $1,500/mo by team size, no contracts.
+Meta_description: We drive to your Tulsa shop and fix quotes, invoices, and scheduling with you at the counter. From $1,500/mo by team size, no contracts.
 
 ----
 
@@ -55,9 +55,15 @@ The same things eating every small business's week:
 
 If a task is mostly reading, understanding, and typing, a computer does it better now. Our job is finding those tasks in your business and handing them off, one per session, permanently.
 
-## What we see in Tulsa
+## A lunch in Tulsa that changed our talk
 
-Tulsa is about 70 miles and just over an hour east, Highway 51 to the Cimarron Turnpike, and we're in Broken Arrow, Owasso, Jenks, Bixby, and Sand Springs often enough to know which exits back up at four o'clock. The Tulsa-side businesses that reach us tend to be contractors and remodelers juggling draws and change orders, cleaning and restoration companies living in insurance paperwork, event venues and studios booking by text, and lab and medical offices with an onboarding process that is mostly forms. We meet at your business. If you're not sure which task to start with, our pages for <a href="/automate-first/contractors">contractors</a>, <a href="/automate-first/cleaning-companies">cleaning companies</a>, <a href="/automate-first/event-venues">event venues</a>, and <a href="/automate-first/gyms-and-salons">gyms, salons, and studios</a> are the short version of the first session.
+In August 2026, four days before we spoke to about 80 people at the Stillwater Chamber, Logan drove to Tulsa and had lunch with two people from the Oklahoma Cyber Innovation Institute at The University of Tulsa. The talk was about AI for small business. That conversation put real meat on the half about scams.
+
+You can read what came out of it: <a href="/notes/spot-ai-scams">how to spot an AI scam</a> and <a href="/notes/spot-a-fake-video-meeting">how to spot a fake video meeting</a>. Logan has also sat in on the AI security sessions at BSides Tulsa, the city's security conference. So when we put AI on your invoices or your inbox, keeping the crooks out is part of the job from day one.
+
+## How we work in Tulsa
+
+Tulsa is about 70 miles and just over an hour east, Highway 51 to the Cimarron Turnpike, with Broken Arrow, Owasso, Jenks, Bixby, and Sand Springs all inside the normal drive. The Tulsa businesses this fits best are contractors and remodelers juggling draws and change orders, cleaning and restoration companies living in insurance paperwork, event venues and studios booking by text, and lab and medical offices with an onboarding process that is mostly forms. We meet at your business. If you're not sure which task to start with, our pages for <a href="/automate-first/contractors">contractors</a>, <a href="/automate-first/cleaning-companies">cleaning companies</a>, <a href="/automate-first/event-venues">event venues</a>, and <a href="/automate-first/gyms-and-salons">gyms, salons, and studios</a> are the short version of the first session.
 
 ## The proof
 
@@ -88,7 +94,7 @@ Faq:
 -
   question: Do you actually come to Tulsa?
   answer: >
-    Yes. We're based in Stillwater, about an hour down Highway 51, and we regularly work on site in Tulsa when the process we're fixing lives in the building. Sessions are usually weekly and at your business, plus direct text access in between.
+    Yes. We're based in Stillwater, about an hour down Highway 51, and we come to you when the process we're fixing lives in the building. Sessions are usually weekly and at your business, plus direct text access in between.
 -
   question: What does an AI consultant cost in Tulsa?
   answer: >

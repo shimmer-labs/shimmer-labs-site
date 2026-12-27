@@ -716,11 +716,11 @@ return [
         exit;
       }
     ],
-    // Retired service pages (pre-2026 positioning) -> current custom-apps page
+    // Retired service pages -> AI Concierge (custom apps and API work ended Dec 2026)
     [
-      'pattern' => 'services/(full-stack-saas|idea-to-web-app|ios-apps|wireframe-to-web-app|mobile-apps|web-apps|shopify)',
+      'pattern' => 'services/(custom-apps|api-integrations|full-stack-saas|idea-to-web-app|ios-apps|wireframe-to-web-app|mobile-apps|web-apps|shopify)',
       'action'  => function() {
-        header('Location: ' . url('services/custom-apps'), true, 301);
+        header('Location: ' . url('services/concierge'), true, 301);
         exit;
       }
     ],
@@ -805,8 +805,6 @@ return [
           'services/assessment',
           'oklahoma-city-ai-consultant',
           'tulsa-ai-consultant',
-          'services/custom-apps',
-          'services/api-integrations',
           'ai-agents-guide',
           'ai-security-business',
           'ai-security-education',

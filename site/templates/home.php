@@ -85,7 +85,6 @@
         <span class="build-card__arrow">View Details →</span>
       </a>
     </div>
-    <p class="build-section__more">Also in the shop: <a href="/services/custom-apps">custom web and iOS apps</a> and <a href="/services/api-integrations">API integrations</a>, for when the fix is a product, not a process.</p>
   </div>
 </section>
 

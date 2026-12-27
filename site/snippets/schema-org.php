@@ -69,7 +69,7 @@ if ($page->intendedTemplate()->name() === 'home') {
     '@id' => $site->url() . '#business',
     'name' => 'Shimmer Labs',
     'image' => url('assets/images/shimmer-labs-logo.png'),
-    'description' => 'Operations and AI consulting for Oklahoma small businesses. Free Snapshot, Operations Assessment ($1,500 to $2,500 one time), AI Concierge (done-with-you, regular on-site sessions, $1,500 to $8,000/mo by team size), Sidecar (AI-assisted workflows built for you, from $1,000 + from $250/mo), Custom Apps and API Integrations. Based in Stillwater, Oklahoma.',
+    'description' => 'Operations and AI consulting for Oklahoma small businesses. Free Snapshot, Operations Assessment ($1,500 to $2,500 one time), AI Concierge (done-with-you, regular on-site sessions, $1,500 to $8,000/mo by team size), Sidecar (AI-assisted workflows built for you, from $1,000 + from $250/mo). Based in Stillwater, Oklahoma.',
     'url' => $site->url(),
     'email' => 'logan@shimmerlabs.co',
     'telephone' => '+1-405-880-6674',
@@ -126,46 +126,6 @@ if ($page->intendedTemplate()->name() === 'home') {
               'value' => 1,
               'unitCode' => 'MON'
             ]
-          ]
-        ],
-        [
-          '@type' => 'Offer',
-          'itemOffered' => [
-            '@type' => 'Service',
-            'name' => 'Custom Apps (Web)',
-            'description' => 'Web apps from wireframes to launched product. Flat-priced per scope.'
-          ],
-          'priceSpecification' => [
-            '@type' => 'PriceSpecification',
-            'minPrice' => '15000',
-            'priceCurrency' => 'USD'
-          ]
-        ],
-        [
-          '@type' => 'Offer',
-          'itemOffered' => [
-            '@type' => 'Service',
-            'name' => 'Custom Apps (iOS)',
-            'description' => 'Native iOS apps in Swift. Flat-priced per scope.'
-          ],
-          'priceSpecification' => [
-            '@type' => 'PriceSpecification',
-            'minPrice' => '20000',
-            'priceCurrency' => 'USD'
-          ]
-        ],
-        [
-          '@type' => 'Offer',
-          'itemOffered' => [
-            '@type' => 'Service',
-            'name' => 'API Integrations',
-            'description' => 'Point-to-point integrations for n8n, Zapier, and Make.com.'
-          ],
-          'priceSpecification' => [
-            '@type' => 'PriceSpecification',
-            'minPrice' => '2500',
-            'maxPrice' => '7000',
-            'priceCurrency' => 'USD'
           ]
         ]
       ]
@@ -283,37 +243,6 @@ if ($page->intendedTemplate()->name() === 'service') {
         'priceCurrency' => 'USD'
       ],
       'description' => 'One-time Operations Assessment: a day on site, staff interviews, process maps, an hours ledger, and a written 90-day plan delivered digitally and printed with an in-person walkthrough. $1,500 for teams up to 10, $2,500 for 11 to 50. Half credited to the first AI Concierge month.'
-    ];
-  } elseif ($slug === 'custom-apps') {
-    $serviceSchema['offers'] = [
-      [
-        '@type' => 'Offer',
-        'name' => 'Web App',
-        'priceSpecification' => [
-          '@type' => 'PriceSpecification',
-          'minPrice' => '15000',
-          'priceCurrency' => 'USD'
-        ]
-      ],
-      [
-        '@type' => 'Offer',
-        'name' => 'iOS App',
-        'priceSpecification' => [
-          '@type' => 'PriceSpecification',
-          'minPrice' => '20000',
-          'priceCurrency' => 'USD'
-        ]
-      ]
-    ];
-  } elseif ($slug === 'api-integrations') {
-    $serviceSchema['offers'] = [
-      '@type' => 'Offer',
-      'priceSpecification' => [
-        '@type' => 'PriceSpecification',
-        'minPrice' => '2500',
-        'maxPrice' => '7000',
-        'priceCurrency' => 'USD'
-      ]
     ];
   }
 

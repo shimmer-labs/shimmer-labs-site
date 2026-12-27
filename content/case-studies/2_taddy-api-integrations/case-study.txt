@@ -167,8 +167,8 @@ Tech_stack: TypeScript, Node.js, GraphQL, Taddy Podcast API, npm, Zapier Platfor
 
 ----
 
-Cta_headline: Need your API where your users already work?
+Cta_headline: Want the tools you already use to work together?
 
 ----
 
-Cta_service_link: /services/api-integrations
+Cta_service_link: /services/concierge

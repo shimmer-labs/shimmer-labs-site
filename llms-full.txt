@@ -2,7 +2,7 @@
 
 > Long-form companion to `/llms.txt`. Everything an AI crawler or shortlist tool would want to know about Shimmer Labs in a single file: services with pricing, case studies with full outcomes, founder background, free guides with table-of-contents, audience, and contact. Companion to the structured site at https://shimmerlabs.co.
 
-Last updated: 2026-09-21. When pricing or claims change on the site, this file is updated too.
+Last updated: 2026-12-27. When pricing or claims change on the site, this file is updated too.
 
 ---
 
@@ -16,8 +16,6 @@ The ladder, in order:
 2. **Operations Assessment ($1,500 up to 10 people, $2,500 for 11 to 50, one time)**, a day on site, staff interviews, three to five process maps, an hours ledger, and a written 90-day plan with three priced paths, delivered digitally and printed with an in-person walkthrough. Half credited to the first Concierge month. https://shimmerlabs.co/services/assessment
 3. **AI Concierge ($1,500 to $8,000 a month by team size)**, a standing operations partner, sometimes called a fractional chief of staff. Regular on-site sessions, usually weekly, a couple of hours each, text access between them, every fix built with the owner so they own it. https://shimmerlabs.co/services/concierge
 4. **Sidecar (builds from $1,000, from $250 a month to run)**, when a process is too big to build together, Shimmer Labs builds and runs it. https://shimmerlabs.co/services/sidecar
-
-Also in the shop when the fix is a product rather than a process: Custom Apps (web and iOS) and API Integrations.
 
 Operated by Logan Shimmer. The work is delivered by one engineer, not an agency.
 
@@ -121,55 +119,6 @@ Oklahoma businesses with 1 to 50 people where the owner still does the books, th
 ### Not the right fit for Sidecar
 
 Enterprises with procurement. Businesses looking for a chatbot on their website. Anyone wanting to replace their team with AI. Anyone wanting build-it-and-walk-away pricing on something that requires maintenance. Anyone whose total automation budget caps under $250/mo.
-
----
-
-## Custom Apps
-
-URL: https://shimmerlabs.co/services/custom-apps
-
-### Pricing
-
-- **Web apps from $15,000.** Flat-priced per scope.
-- **iOS apps from $20,000.** Flat-priced per scope.
-
-### Proof
-
-- **TreeBidPro:** Wireframes Kristen Hadley had been sitting on for over a year, shipped as a production-ready web app in 2 weeks. React, Vite, Supabase, pricing-rule engine, LLM-assisted bid generation, PDF generation, Stripe billing.
-- **Paidly:** Zero to live SaaS processing payments in 6 weeks. 33 paying users at audit time, 95% parsing accuracy on production invoices. Next.js 14, TypeScript, Supabase, Gemini 2.0 Flash-Lite, Stripe Connect, Notion API, Chrome Web Store.
-- **EventSnag:** Native iOS app, App Store published. Swift, SwiftUI, OpenAI Vision API, Google Calendar, iOS Share Extension, Core Data, Push Notifications.
-
-### What's included
-
-- Production-grade code: TypeScript strict mode, Swift best practices, proper architecture.
-- Fully responsive web, native iOS in Swift (no React Native, no Flutter web wrappers).
-- CI/CD pipeline. Push to GitHub, auto-deploy.
-- Database design: Supabase with Row-Level Security on web, Core Data on iOS.
-- Payments-ready: Stripe (subscriptions, one-time, in-app purchases).
-- Code walkthrough, deployment guide, App Store submission, and 2-8 weeks post-launch bug-fix support.
-
----
-
-## API Integrations
-
-URL: https://shimmerlabs.co/services/api-integrations
-
-### Pricing
-
-- **$2,500 - $7,000 per integration.** Flat-priced.
-- Tiers: Simple Integration (2 platforms, basic data flow) $2,500. Complex Integration (3+ platforms, custom logic, retry, webhooks) $5,000. Custom Node/Plugin (full marketplace integration, npm-published, tested, documented) $7,000.
-
-### Proof
-
-- **Taddy:** Shipped the Taddy Podcast API across n8n, Zapier, and Make.com simultaneously, three production integrations, one shipment. TypeScript, Node.js, GraphQL, npm-published, Zapier Platform, Make.com Developer Platform, n8n Community Nodes.
-
-### What's included
-
-Clean production-ready code. Documentation. Jest test coverage on critical paths. 30-90 days post-launch support depending on scope. Full source code handoff, no vendor lock-in.
-
-### Restricted toolset (by design)
-
-We work with n8n, Zapier, and Make.com. Not Workato, not MuleSoft. The focus is faster delivery and fewer bugs. If you need an enterprise integration platform, we'll point you to someone else.
 
 ---
 
