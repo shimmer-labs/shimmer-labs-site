@@ -22,6 +22,11 @@ RewriteEngine on
 #
 # RewriteBase /
 
+# www is a second front door: send every www address, deep pages included, to the
+# main site (Dec 27 2026). Canonicals and the sitemap all use the bare domain.
+RewriteCond %{HTTP_HOST} ^www\.shimmerlabs\.co$ [NC]
+RewriteRule ^ https://shimmerlabs.co%{REQUEST_URI} [R=301,L,NE]
+
 # block files and folders beginning with a dot, such as .git
 # except for the .well-known folder, which is used for Let's Encrypt and security.txt
 RewriteRule (^|/)\.(?!well-known\/) index.php [L]

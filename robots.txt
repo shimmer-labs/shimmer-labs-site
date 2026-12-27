@@ -15,7 +15,7 @@ Sitemap: https://shimmerlabs.co/sitemap.xml
 # Disallow admin/panel areas (Kirby CMS)
 Disallow: /panel
 Disallow: /kirby
-Disallow: /site
+Disallow: /site/
 
 # Cloudflare email-obfuscation helper, not a page
 Disallow: /cdn-cgi/
