@@ -55,9 +55,9 @@ The same things eating every small business's week:
 
 If a task is mostly reading, understanding, and typing, a computer does it better now. Our job is finding those tasks in your business and handing them off, one per session, permanently.
 
-## A lunch in Tulsa that changed our talk
+## A lunch that changed our talk
 
-In August 2026, four days before we spoke to about 80 people at the Stillwater Chamber, Logan drove to Tulsa and had lunch with two people from the Oklahoma Cyber Innovation Institute at The University of Tulsa. The talk was about AI for small business. That conversation put real meat on the half about scams.
+In August 2026, four days before we spoke to about 80 people at the Stillwater Chamber, Logan had lunch with two people from the Oklahoma Cyber Innovation Institute at The University of Tulsa. The talk was about AI for small business. That conversation put real meat on the half about scams.
 
 You can read what came out of it: <a href="/notes/spot-ai-scams">how to spot an AI scam</a> and <a href="/notes/spot-a-fake-video-meeting">how to spot a fake video meeting</a>. Logan has also sat in on the AI security sessions at BSides Tulsa, the city's security conference. So when we put AI on your invoices or your inbox, keeping the crooks out is part of the job from day one.
 
