@@ -68,7 +68,7 @@ Some processes need an engineer to build and run them. <a href="/case-studies/sw
 - <a href="/case-studies/stillwater-landscaper">A Stillwater landscaper</a>: two hours of nightly typing became one photo of the day's job sheet, handwriting and Spanish included.
 - <a href="https://www.stillwaterchamber.org/economic-development/small-business-university" rel="noopener" target="_blank">Stillwater Chamber Small Business University</a>: we teach the AI and marketing session.
 - Meridian Technology Center: "AI for the Boring Parts of Your Business," a hands-on workshop for local owners.
-- <a href="https://ceat.catalog.instructure.com/browse/ai/courses/ai-literacy-and-application-for-technical-professionals" rel="noopener" target="_blank">OSU CEAT AI for Industry microcredential</a>, completed through OSU CEAT Professional Development.
+- <a href="https://ceat.catalog.instructure.com/browse/ai/courses/ai-literacy-and-application-for-technical-professionals" rel="noopener" target="_blank">AI Literacy and Application for Technical Professionals</a>: Logan developed the curriculum with OSU CEAT Professional Development.
 - We sit in the room for things like the <a href="/notes/stillwater-state-of-the-city-2026">State of the City</a> and write up what matters if you run a business here.
 
 ## Who this is for
